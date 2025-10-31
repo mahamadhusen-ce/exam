@@ -1,0 +1,6495 @@
+#Which tissue belongs to avascular tissue?
++epithelial tissue
+-connective tissue
+-muscular tissue
+-nervous tissue
+-mucoid tissue
+
+#Identify epithelial tissue which has more than one layer.
++stratified
+-simple
+-pseudostratified
+-respiretory epithelium
+-transitional epithelium
+
+#Which type of epithelium lines pericardium, pleura and peritonium?
++mesothelim
+-endothelium
+-stratified squamous epithelium
+-pseudostratified epithelium
+-simple cuboidal epithelium
+
+#Which type of epithelium lines vascular system and lymphatic vessels?
++endothelium
+-mesothelium
+-transitional epithelium
+-pseudostratified epithelium
+-simple cuboidal epithelium
+
+#Which epithelium provides protection function?
++stratified squamous epithelium
+-simple squamous
+-simple cuboidal
+-mesothelium
+-endothelim
+
+#Which type of epithelium lines oral cavity, esophagus,anal canal and vagina?
++stratified squamous nonkeratinized epithelium
+-stratified suamous keratinized epithelium
+-simple squamous
+-transitional epithelium
+-psedostratified epithelim
+
+#Which type of epithelium covers epidermis?
++stratified suamous keratinized epithelium
+-stratified squamous nonkeratinized epithelium
+-simple squamous
+-transitional epithelium
+-psedostratified epithelim
+
+#Which type of epithelium lines intestine and gallbladder?
++simple columnar epithelium
+-stratified squamous nonkeratinized epithelium
+-simple squamous
+-stratified suamous keratinized epithelium
+-simple cuboidal epithelium
+
+#Which type of epithelium lines conjunctiva?
++stratified columnar epithelium
+-startified cuboidal epithelim
+-startified squamous keratinized epithelium
+-stratified squamous nonkeratinized epithelium
+-simple cuboidal epithelium
+
+#Which type of epithelium lines trachea, nasal cavity, bronchi?
++psedostratified epithelim
+-startified squamous keratinized epithelium
+-stratified squamous nonkeratinized epithelium
+-simple cuboidal epithelium
+-transitional epithelium
+
+#Which type of epithelium lines renal calyces, ureters and bladder ?
++transitional epithelium
+-startified squamous keratinized epithelium
+-stratified squamous nonkeratinized epithelium
+-simple cuboidal epithelium
+-stratified columnar epithelium
+
+#Which organ contains microvilli on the top of epithelial surface?
++small intestine
+-stomach
+-bronchi
+-follopian tubes
+-epididymis
+
+#What is the function of microvilli?
++greatly increase the free surface area
+-facilitate movement of spermatozoa
+-facilitate movement od inhaled dust
+-provide estethic beauty
+-detects movement of viruses and bacteria
+
+#What kind of cell projection forms brush border or striated border?
++microvilli
+-stereocilia
+-cilia
+-flagella
+-dendrite
+
+#Which type of cytoskeleton facilitates formation of microvilli?
++microfilaments
+-intermediate filaments
+-microtubules
+-keratin
+-tubulin
+
+#Which organ contains stereocilia on the top of epithelial surface?
++male reproductive system: epididymis
+-female reproductive system: ovaries
+-nervous system: brain
+-respiratory system: bronchi
+-urinary system : Bowman capsule
+
+#What is the function of stereocilia?
++increase the cell's surface area
+-facilitate movement of spermatozoa
+-facilitate movement od inhaled dust
+-provide estethic beauty
+-detects movement of viruses and bacteria
+
+#What kind of cell projection has a motion-detecting function present in inner ear sensory cells?
++stereocilia
+-cilia
+-microvilli
+-microcilia
+-axons
+
+#Which type of cell projections have the function of increasing the cell's surface area?
++microvilli and stereocilia
+-microvilli and cilia
+-cilia and stereocilia
+-stereocilia and axon
+-axon and dendrite
+
+#Which type of cytoskeleton facilitates formation of stereocilia?
++microfilaments
+-intermediate filaments
+-microtubules
+-keratin
+-tubulin
+
+#Which organ contains cilia on the top of epithelial surface?
++respiratory tract
+-urinary system
+-digestive system
+-endocrine system
+-non of them
+
+#What is the function of stereocilia?
++increase the cell's surface area
+-moveing fliud and particles aling epithelial surface
+-absorprion
+-detects movement of viruses and bacteria
+-secretion and digestion
+
+#Which type of cytoskeleton facilitates formation of stereocilia?
++microfilaments
+-microtubules
+-intermediate filaments
+-keratin
+-actin and myosin
+
+#What kind of disease forms due to immotile cilia?
++Kartagener syndrome
+-Parkinson syndrome
+-Diabetus mellitus
+-AIDS
+-Acute gastritis
+
+#Which type of gland has excretory duct?
++exocrine glands
+-endocrine glands
+-thyroid gland
+-adrenal gland
+-parathyroid gland
+
+#What is the difference between simple and compound glands?
++simple glands' ducts not branched;compound glands' have branched ducts
+-both haven't got ducts
+-simple glands always branched alveolar; compund glands always branched tubular
+-one of them belongs to endocrine glands
+-simple glands release the secret into the blood; compound release the secret into th secretory duct
+
+#Identify the mechanism of secretion of glands that happens with cell disruption and releasing the product into the glands' lumen.
++holocrine secretion
+-merocrine secretion
+-apocrine secretion
+-paracrine secretion
+-endocrine secretion
+
+#Identify the mechanism of secretion of glands that happens with releasing the product together with small amounts of cytoplasm and cell membrane.
++apocrine secretion
+-merocrine secretion
+-holocrine secretion
+-paracrine secretion
+-endocrine secretion
+
+#Identify the mechanism of secretion of glands that happens with typical exocytosis from membrane-bound vesicles or secretory granules.
++merocrine secretion
+-apocrine secretion
+-holocrine secretion
+-paracrine secretion
+-endocrine secretion
+
+#Which gland has a compound acinar structure?
++exocrine pancreas
+-sebaceous glands
+-thyroid gland
+-mucous glands of colon
+-sweat glands
+
+#Identify the process where one type of epithelial tissue may undergo transformation into another type.
++metaplasia
+-displasia
+-neoplasia
+-necrosis
+-inflammation
+
+#What type of collagen is present in basal lamina?
++type IV collagen
+-type V collagen
+-type VI collagen
+-type VII collagen
+-type VIII collagen
+
+#What type of collagen is present in reticular lamina?
++type III collagen
+-type II collagen
+-type I collagen
+-type IV collagen
+-type V collagen
+
+#Which type of junctional complexes connects epithelial cells to the underlying basal lamina?
++hemidesmosomes
+-desmosomes
+-tight junctions
+-adherent junction
+-gap junctions
+
+#Which type of junctional complexes forms a continuous band (belt) around the cell?
++tight and adherent junctions
+-gap and tight junctions
+-desmosomes and hemidesmosomes
+-hemidesmosomes and adherent junctions
+-tight junction and desmosomes
+
+#Which type of junctional complexes allows the direct transfer of small molecules and ions from one cell to another?
++gap junction
+-tight junction
+-adherent junction
+-desmosomes
+-hemidesmosomes
+
+#Which of the following cellular features is used in naming types of epithelia?
++number of cell layers
+-shape of cells in the basal layer
+-presence of a basal lamina
+-size of the nuclei
+-nature of cell junction that are present
+
+#What type of epithelium covers the epidermis?
++stratified squamous keratinized epithelium
+-pseudostratified epithelium
+-transitional epithelium
+-urothelium
+-stratified squamous nonkeratinized epithelium
+
+#What type of epithelium lines urinary bladder?
++urothelium
+-endothelium
+-mesothelium
+-respiratory epithelium
+-simple squamous epithelium
+
+#Identify main functions of basement membrane.
++physical support and provide nourishment
+-provide mitotic division
+-signal transduction to neurons
+-provide movement of cells
+-provide changing of shape
+
+#Identify fluid connective tissue.
++blood
+-loose connective tissue
+-dense regular connective tissue
+-dense irregular connective tissue
+-mucoid tissue
+
+#Identify the extracellular material of blood.
++plasma
+-collagen fibers
+-glycosaminoglycans
+-elastic fibers
+-proteoglycans
+
+#What is hematocrit?
++volume of packed RBCs in a sample of blood
+-volume of packed WBCs in a sample of blood
+-volume of packed platelets in a sample of blood
+-volume of packed plasma in a sample of blood
+-volume of packed macrophages in a sample of blood
+
+#What is the function of albumin?
++maintain osmotic pressure
+-maintains thermoregulatory system
+-maintains blood pressure
+-maintains physical pressure
+-maintains normal pH
+
+#What kind of cells comprise "buffy coat"?
++WBCs and platelets
+-WBC and RBCs
+-RBCs, WBCs and platelets
+-plasma and serum
+-only WBCs
+
+#What is the difference between plasma and serum?
++serum does not contain clotting factors
+-serum is artificial plasma
+-serum is a synonym for plasma
+-plasma is abundant with nutrients
+-serum is abundunt with nutrient
+
+#Which type of epithelium covers epidermis?
++stratified suamous keratinized epithelium
+-stratified squamous nonkeratinized epithelium
+-simple squamous
+-transitional epithelium
+-psedostratified epithelim
+
+#Identify anucleated cell.
++RBCs
+-neutrophils
+-basophils
+-platelets
+-macrophages
+
+#What is the reason for sickle cell anemia?
++an amino acid substitution in hemoglobin
+-damaging of spectrin
+-malaria
+-containing nucleus in RBCs
+-containing specific granules in RBCs
+
+#Identify cells that belongs to granulocytes?
++neutrophils and basophils
+-basophils and monocytes
+-monocytes and eosinophils
+-eosinophils and lymphocytes
+-lymphocytes and monocytes
+
+#Identify cells that belongs to granulocytes?
++lymphocytes and monocytes
+-neutrophils and basophils
+-basophils and monocytes
+-monocytes and eosinophils
+-eosinophils and lymphocytes
+
+#What is primary or azurophilic granules?
++lysosomes
+-mitochondria
+-peroxisomes
+-proteosomes
+-microtubules
+
+#What kind os cells contain specific granules?
++neutrophils, basophils, eosinophils
+-basophils, RBCs and monocytes
+-monocytes, lymphocytes and eosinophils
+-eosinophils and lymphocytes
+-lymphocytes and monocytes
+
+#What type of cells haven't got nuclei?
++RBCs
+-platelets
+-lymphocytes
+-monoctes
+-eosinophils and lymphocytes
+
+#Which type of cells have lobulated nuclei?
++neutrophils, basophils, eosinophils
+-basophils, RBCs and monocytes
+-monocytes, lymphocytes and eosinophils
+-eosinophils and lymphocytes
+-lymphocytes and monocytes
+
+#What kind of cell releases enzyme histaminase to decrease amount of histamine during allergic reactions?
++eosinophils
+-basophils
+-RBCs, WBCs and platelets
+-monoctes
+-lymphocytes and neutrophils
+
+#Identify the cell that increases during the allergic reactions and helminthic diseases.
++eosinophils
+-basophils
+-neutrophils
+-monoctes
+-lymphocytes
+
+#What kind of cell contain histamin and heparin responsible for allergic reactions?
++basophils
+-neutrophils
+-eosinophils
+-lymphocytes
+-monoctes
+
+#Which type of cells hasn't got lobulated nuclei?
++monoctes and lymphocytes
+-monocytes, lymphocytes and eosinophils
+-eosinophils and lymphocytes
+-basophils, RBCs and monocytes
+-neutrophils, basophils, eosinophils
+
+#What cell in circulating blood is the precursor to microglia and most antigen-presenting cells?
++monoctes
+-lymphocytes
+-eosinophils
+-basophils
+-neutrophils
+
+#What is the approximate lifespan of circulating erythrocytes?
++4 months
+-8 days
+-20 days
+-5 weeks
+-1 year
+
+#which of the following blood cells differentiate outside of the bone marrow?
++T lymphocytes
+-basophils
+-neutrophils
+-eosinophils and lymphocytes
+-RBCs and platelets
+
+#Which type of platelet granules contains ADP, ATP and seratonin?
++delta granules
+-alpha granules
+-sigma granules
+-beta granules
+-gamma granules
+
+#Identify the correct answer according to the next definition: very small nonnucleated, membrane-bound cell fragments.
++platelets
+-RBCs
+-basophils and monocytes
+-monocytes and lymphocyes
+-granulocytes and agranulocytes
+
+#What kind of cells are formed by the fragmentation of megakaryocytes?
++platelets
+-RBCs
+-basophils and monocytes
+-monocytes and lymphocyes
+-granulocytes and agranulocytes
+
+#How do platelets adhere to collagen in the vascular wall during the bleeding?
++by glycocalyx
+-by pseudopods
+-by using tight and adherent junctions
+-release phospholipids to adhere
+-bind through synapses
+
+#Which leukocyte is the most abundant in a peripheral smear of blood?
++neutrophils
+-basophils
+-lymphocytes
+-monoctes
+-eosinophils and lymphocytes
+
+#Which cell has large blue granules, often obscuring the nucleus?
++Basophils
+-Eosinophil
+-Monocytes
+-Lymphocytes
+-Neutrophil
+
+#Which of the following is not considered a "formed element"?
++Plasma
+-Erythrocytes
+-Monocytes
+-Lymphocytes
+-Neutrophil
+
+#Approximately what percentage of the volume of blood do the hematocrit comprise?
++45
+-25
+-75
+-90
+-5
+
+#What kind of cells comprise hematocrit?
++RBCs
+-Eosinophils
+-Basophils
+-neutrophils
+-plasma and serum
+
+#Which of the following is the most abundant in a peripheral smear of blood?
++Erythrocytes
+-Eosinophils
+-Basophils
+-neutrophils
+-lymphocyes
+
+#What is another term for a platelet?
++Thrombocyte
+-Monocyte
+-Basophils
+-neutrophils
+-lymphocyes
+
+#Which leukocyte usually has a bi-lobed nucleus?
++Eosinophil
+-Monocytes
+-Basophils
+-Neutrophil
+-lymphocytes
+
+#Which kind of cell does have surface receptors for immunoglobulin E (IgE)?
++basophils
+-platelets
+-lymphocytes
+-Neutrophil
+-eosinophils
+
+#What kind of substance increases vascular wall permeability that leads to edema?
++histamine
+-heparine
+-myeloperoxidase
+-phospholipase A
+-platelet-activating factor
+
+#Which of the cells is also responsible for removing antigen-antibody complexes from interstitial fluid by phagocytosis?
++Eosinophil
+-Lymphocytes
+-Basophils
+-Neutrophil
+-Erythrocytes
+
+#What we call the substance consisting from apoptotic neutrophils, bacteria, semidigested material and tissue fluid?
++pus
+-secret
+-necrotic tissue
+-tumor substance
+-cancer
+
+#Which of the following cells is accociated with antibody production?
++lymphocytes
+-monocytes
+-basophils
+-Neutrophil
+-Eosinophil
+
+#Which of the following possesses specific and azurophilic granules?
++Neutrophil
+-Monocytes
+-Lymphocytes
+-Erythrocytes
+-platelets
+
+#What kind of structures do comprise ECM?
++fibers, ground substance
+-fibroblasts and ground substance
+-macrophages and fibroblasts
+-adipose tissue and ground substance
+-plasma cells and fibers
+
+#What type of protein do collagen and reticular fibers compose?
++collagen protein
+-elastic protein
+-bilirubin
+-proteoglycans
+-hemoglobin
+
+#What type of preotein is most abundant in the human body?
++collagen protein
+-elastic protein
+-bilirubin
+-proteoglycans
+-hemoglobin
+
+#Identify fibrillar collagen.
++I, II, III
+-IV and X
+-VII and IX
+-IV and VII
+-IV and III
+
+#Identify Linking/anchoring collagen.
++VII
+-II
+-I
+-III
+-VI
+
+#Which type of Vitamin is necessary for collagen formation?
++Vitamin C
+-Vitamin B
+-Vitamin A
+-Vitamin D
+-Vitamin PP
+
+#What type of collagen composes reticular fibers?
++collagen III
+-collagen I
+-collagen II
+-collagen IV
+-collagen VII
+
+#Which type of fibers belongs to argyrophilic fibers?
++reticular fibers
+-elastic fibers
+-collagen II
+-artificial fibers
+-proteoglycans
+
+#What is the difference between reticular and collagen fibers?
++reticular fibers contain more carbohydrates compare to collagen fibers
+-reticular fibers contain more lipids compare to collagen fibers
+-reticular fibers contain more Fe+compare to collagen fibers
+-reticular fibers contain more vitamin C compare to collagen fibers
+-there is no difference between them
+
+#What type of fibers serves as supportive stroma for the parenchymal secretory cells and rich microvasculature of the liver and endocrine glands?
++reticular fibers
+-collagen fibers
+-elastic fibers
+-muscular fibers
+-artificial fibers
+
+#What type of fibers are present in the stroma of hemopoietic tissue (bone marrow), the spleen, and lymph nodes where they support rapidly changing populations of proliferating cells and phagocytic cells?
++reticular fibers
+-collagen fibers
+-elastic fibers
+-muscular fibers
+-artificial fibers
+
+#Identify fibers that have rubberlike properties that allow tissue containing these fibers, such as the stroma of the lungs, to be stretched or distended and return to their original shape.
++elastic fibers
+-collagen fibers
+-reticular fibers
+-muscular fibers
+-artificial fibers
+
+#Identify protein that serves as scaffolds for elastin during formation of elastic fibers.
++fibrillin
+-collagen
+-chondroitin sulfate
+-heparan sulfate
+-laminin
+
+#What kind of disease is characterized by a lack of resistance in tissues rich in elastic fibers?
++Marfan syndrom
+-Kartagener syndrome
+-Osteogenesis imperfecta
+-Ehler-Danlos type IV
+-Scurvy
+
+#Identify the most ubiquitous GAG.
++hyaluronic acid
+-chondroitin sulfate
+-dermatan sulfate
+-keratan sultafe
+-heparan sulfate
+
+#What kind of substances due to their high negative charge can sequester cations as well as water?
++GAGs
+-Fibronectin
+-glycoprotein
+-osteonectin
+-laminin
+
+#Identify the structure of proteoglycan.
++protein+GAGs
+-GAGs+carbohydrates
+-GAG+lipids
+-glycoproteins+GAGs
+-sugar+sugar
+
+#Which type of proteoglycan is present in cartilage?
++aggrecan
+-perlecan
+-chondroitin sulfate
+-syndecan
+-decorin
+
+#What kind of substance allows the adhesion of cells to their substrate?
++glycoproteins
+-preoteoglycans
+-GAG+lipids
+-intermidiate filaments
+-microtubules
+
+#Identify multiadhesive glycoprotein that attaches epithelial integrins to collagen type IV and specific proteoglycan.
++laminin
+-fibronectin
+-osteonectin
+-chondronectin
+-non of them
+
+#What kind of pressure forces water out across the capillary wall?
++hydrostatic pressure
+-osmotic pressure
+-absolute pressure
+-vacuum pressure
+-atmospheric pressure
+
+#What kind of pressure draws water back into the capillaries?
++osmotic pressure
+-hydrostatic pressure
+-absolute pressure
+-vacuum pressure
+-atmospheric pressure
+
+#What type of tissue locates beneath the epithelial lining of many organs and filling the spaces between fibers of muscle and nerve?
++loose connective tissue
+-dense regular connective tissue
+-dense irregular connective tissue
+-cartilage
+-adipose tissue
+
+#What kind of tissue provides resistance to stress from all directions?
++dense irregular connective tissue
+-dense regular connective tissue
+-loose connective tissue
+-cartilage
+-adipose tissue
+
+#identify examples for dense irregular connective tissue.
++the deep dermis layer of skin and capsules surrounding most organs.
+-the epithelial lining of many organs and filling the spaces between fibers of muscle and nerve
+-tendons and ligaments
+-non of them
+-cartilage and bones
+
+#What kind of tissue consists mostly of type I collagen bundles and fibroblasts aligned in parallel for great resistance to prolonged or repeated stresses from the same direction?
++dense regular connective tissue
+-dense irregular connective tissue
+-loose connective tissue
+-cartilage
+-adipose tissue
+
+#identify examples for dense regular connective tissue.
++tendons and ligaments
+-the epithelial lining of many organs and filling the spaces between fibers of muscle and nerve
+-the deep dermis layer of skin and capsules surrounding most organs.
+-cartilage and bones
+-non of them
+
+#What kind of tissue is an abundant with a ground substance composed chiefly of hyaluronan, gelatinous, with sparse collagen fibers and scattered fibroblasts?
++mucoid tissue
+-loose connective tissue
+-dense regular connective tissue
+-dense irregular connective tissue
+-reticular tissue
+
+#What kind of tissue provides a framework with specialized microenvironments for cells in hemopoietic tissue and some lymphoid organs (bone marrow, lymph nodes, and spleen)?
++reticular tissue
+-loose connective tissue
+-dense regular connective tissue
+-dense irregular connective tissue
+-areolar connective tissue
+
+#A 33-year-old homeless woman has been living in an abandoned building and eating dried meat and bread from the dumpster behind a delicatessen. She smokes cigarettes “bummed” from others. She presents at a free clinic with bleeding under the skin, particularly around hair follicles, and bruises on her arms and legs. She is irritable, clinically depressed, and fatigued with general muscle weakness. Her gums are bleeding, swollen, purple, and spongy, with several loose teeth. She has an infected toe, which may be broken. She is afebrile, a glucose finger-stick is normal, and the urine dipstick shows no sugar, protein, or ketones. You suspect a vitamin deficiency. What might be the underlying mechanism for this patient’s symptoms?
++formation unstable collagen helices
+-stimulation of prolyl hydroxylase
+-decreased degradation of collagen
+-organ fibrosis
+-excessive callus formation in healing fractures
+
+#What kind of tissue contains cells with multiple lipid droplets interspersed among abundant mitochondria, which helps give this tissue a darker appearance.
++Brown adipose tissue
+-White adipose tissue
+-loose connective tissue
+-dense irregular connective tissue
+-dense regular connective tissue
+
+#What kind of hormone serves as a "satiety factor" which helps regulate the appetite under normal conditions and participates in regulating the formation of new adipose tissue?
++leptin
+-growth hormone
+-insulin
+-norepinephrine
+-T3 and T4
+
+#What substance, released from the adrenal gland and some autonomic neurons, increases lipolytic activity in white adipocytes?
++norepinephrine
+-growth hormone
+-insulin
+-leptin
+-glycogen
+
+#What kind of cells derived from monocytes and specialized in turnover of protein fibers and removal of apoptotic cells, tissue debris, or other particulate material, being especially abundant at sites of inflammation.
++macrophages
+-mast cells
+-plasma cells
+-fibroblasts
+-adipocytes
+
+#What kind of cell cointains histamin, heparin, serine proteases, cytokines and promotes allergic reactions known as immediate hypersensitivity reaction?
++mast cell
+-macrophages
+-plasma cells
+-fibroblasts
+-adipocytes
+
+#Identify the cell that lymphocte-derived, antibody-producing cells.
++plasma cells
+-B lymphocytes
+-T lymphocytes
+-M lymphocytes
+-alfa lymphoctyes
+
+#What kind of cells do synthesize and secrete collagen, elastic fibers and GAGs, glycoproteins, multiadhesive glycoproteins?
++fibroblasts
+-plasma cells
+-macrophages
+-mast cells
+-adipocytes
+
+#What kind of cells do have receptors for IgE on their cell surface?
++mast cells
+-plasma cells
+-macrophages
+-fibroblasts
+-adipocytes
+
+#Leptin acts on the hypothalamus, decreases the appetite, ultimately resulting in
++weight loss
+-weight gain
+-maintains calcium in the body
+-maintains ugar in the body
+-non of them
+
+#The reticular fibers are made up of
++type III collagen
+-type I collagen
+-type I collagen
+-type VIII collagen
+-type VI collagen
+
+#Identify tissue that has mineralized extracellular matrix.
++bone
+-cartilage
+-dense regular connective tissue
+-dense irregular connective tissue
+-adipose and loose connective tissue
+
+#Which type of collagen is a major structural component in bone ECM?
++Type I collagen
+-Type II collagen
+-Type III collagen
+-Type IV collagen
+-Type VI collagen
+
+#Identify the cells that are found in cavities (lacunae) between bone matrix layers (lamellae), with cytoplasmic processes in small canaliculi that extend into the matrix.
++Osteocytes
+-Osteoblasts
+-Osteoclasts
+-Mesenchymal cells
+-Adipocytes
+
+#Identify cells that synthesize and secrete the organic components of the matrix.
++Osteoblasts
+-Osteocytes
+-Osteoclasts
+-Mesenchymal cells
+-Adipocytes
+
+#Which type of cells has a giant, multinucleated appearance and is involved in removing calcified bone matrix and remodeling bone tissue?
++Osteoclasts
+-Osteocytes
+-Osteoblasts
+-Mesenchymal cells
+-Adipocytes
+
+#Identify glycoprotein of bone tissue.
++Osteonectin
+-Chondronectin
+-Fibronectin
+-Laminin
+-Aggrecan
+
+#What is osteoid?
++newly formed bone matrix
+-matrix that undergo mineralization
+-newly formed cartilage matrix
+-functional unit of bone
+-non of them
+
+#Which type of noncollagenous protein binds Ca2+ions and concentrates this mineral locally?
++osteocalcin
+-osteonectin
+-osteophosphin
+-chondronection
+-fibronectin
+
+#What do matrix vesicles produced by osteoblasts contain?
++alkaline phosphotase and enzymes
+-myeloperoxidase
+-lysozyme and defensins
+-osteonectin and osteocalsin
+-aggrecan and perlecan
+
+#What kind of substance provides diffusion of metabolites between osteocytes and blood vessels?
++interstitial fluid
+-endosteum
+-periosteum
+-matrix vesicles
+-osteocalcin and osteonectin
+
+#Identify the cells that maintain calcified matrix and their death is followed by rapid matrix resorption.
++Osteocytes
+-Osteoclasts
+-Osteoblasts
+-Mesenchymal cells
+-Adipocytes
+
+#Identify the location of osteoclasts.
++resorption lacunae or Howship lacunae
+-osteocytic lacunae
+-interstitial tissue
+-sinusoids
+-perichondrium
+
+#What kind of microenvironment occurs between the osteoclast and matrix in which bone resorption happens?
++acidic
+-alkaline
+-hyperosmolar
+-isotonic
+-all of them
+
+#What kind of disease formed due to lack of ruffled border on the cell surface of osteoclasts and is characterized by dense, heavy bones?
++osteopetrosis
+-scurvy
+-osteogenesis imperfecta
+-osteomalacia
+-Gout
+
+#What kind of structure binds the periosteum to the bone?
++perforating or Sharpey fibers
+-periodontal ligaments
+-tendon fibers
+-elastic fibers
+-reticular fibers
+
+#Identify location of osteoblasts.
++periosteum and endostium
+-cementum and dentin
+-Howship lacunae
+-perichondrium
+-interstitial fluid
+
+#What kind of tissue provides nutrients to the cartilage?
++perichondrium
+-periosteum
+-endosteum
+-areolar connective tissue
+-reticular tissue
+
+#What kind of cartilage forms pubic symphysis?
++fibrocartilage
+-elastic cartilage
+-hyaline cartilage
+-hyaline and elastic cartilage
+-all of them
+
+#What kind of cartilage forms inervertebral discs?
++fibrocartilage
+-elastic cartilage
+-hyaline cartilage
+-hyaline and elastic cartilage
+-all of them
+
+#What kind of cartilage forms the external ear?
++elastic cartilage
+-fibrocartilage
+-hyaline cartilage
+-hyaline and elastic cartilage
+-non of them
+
+#What kind of cartilage forms the epiglottis?
++elastic cartilage
+-fibrocartilage
+-hyaline cartilage
+-hyaline and elastic cartilage
+-non of them
+
+#What kind of cartilage forms trachea?
++hyaline cartilage
+-fibrocartilage
+-elastic cartilage
+-hyaline and elastic cartilage
+-non of them
+
+#What kind of cartilage forms the articular cartilage of joints?
++hyaline cartilage
+-fibrocartilage
+-elastic cartilage
+-hyaline and elastic cartilage
+-non of them
+
+#What type of glycoprotein is present in chartilage?
++chondronectin
+-osteonectin
+-laminin
+-fibronectin
+-GAG
+
+#What kind of substance provides basophilic stain and forms a territorial matrix around isogenous aggregates?
++GAG
+-collagen type II
+-collagen type I
+-glycoprotein
+-elastic fibers
+
+#Which hormone regulates hyaline cartilage growth?
++somatotropin
+-FSH and LH
+-ADH and oxytocin
+-Aldosterone and cortisol
+-calcitonin and T3
+
+#What kind of cartilage forms an epiphyseal plate?
++hyaline cartilage
+-fibrocartilage
+-elastic cartilage
+-hyaline and elastic cartilage
+-non of them
+
+#Which type of cartilage formed by the mingling of hyaline cartilage and dense connective tissue?
++fibrocartilage
+-elastic cartilage
+-hyaline cartilage
+-hyaline and elastic cartilage
+-all of them
+
+#What is interstitial growth in cartilage?
++mitotic division of preexisting chondrocytes
+-chondroblast differentiation from progenitor cells in the perichondrium
+-mitotic division of preexisting endoderm
+-mitotic division of nephrotome
+-mitotic division of preexisting neural crest cells
+
+#Identify the cartilage that has not perichondrium.
++Intervertebral discs, articular cartilage of joints
+-external ear and epiglottis
+-trachea
+-upper respiratory tract
+-all of them
+
+#The cells that erode the bone matrix are :
++osteclasts
+-osteoblasts
+-octeocytes
+-chondroclasts
+-chondroblasts
+
+#Which of the following is found in Howship's lacunae:
++osteclasts
+-osteoblasts
+-octeocytes
+-chondroclasts
+-chondroblasts
+
+#Which area of the cartilage is relatively poor in collagen and rich in proteoglycan?
++territorial matrix
+-interterritorial matrix
+-epiphysieal plate
+-peripheral areas
+-perichondrium
+
+#Which area of the cartilage is relatively rich in collagen ?
++interterritorial matrix
+-territorial matrix
+-epiphysieal plate
+-peripheral areas
+-perichondrium
+
+#Identify location of chondroblast
++perichondrium
+-endochondrium
+-isogenous aggregates
+-periosteum
+-endosteum
+
+#What kind of cartilage forms the temporary skeleton that is gradually replaced by bone?
++hyaline cartilage
+-fibrocartilage
+-elastic cartilage
+-hyaline and elastic cartilage
+-non of them
+
+#What is intamembranous ossification?
++osteoblasts differentiate directly from mesenchyme and begin secreting osteoid
+-a preexisting matrix of hyaline cartilage is eroded and invaded by osteoblasts, which then begin osteoid production
+-mitotic division of preexisting chondrocytes
+-chondroblast differentiation from progenitor cells in the perichondrium
+-mitotic division of preexisting neural crest cells
+
+#What is endochondrial ossification?
++a preexisting matrix of hyaline cartilage is eroded and invaded by osteoblasts, which then begin osteoid production
+-osteoblasts differentiate directly from mesenchyme and begin secreting osteoid
+-mitotic division of preexisting chondrocytes
+-chondroblast differentiation from progenitor cells in the perichondrium
+-mitotic division of preexisting neural crest cells
+
+#Identify the location of the primary ossification center.
++diaphysis
+-epiphyses
+-methaphysis
+-intervertebral discs
+-elastic and fibrocartilage
+
+#Identify the location of the secondary ossification center.
++epiphyses
+-diaphysis
+-methaphysis
+-intervertebral discs
+-elastic and fibrocartilage
+
+#Identify thin filaments.
++actin
+-myosin
+-tubulin
+-desmin
+-keratin
+
+#Identify thick filaments.
++myosin
+-actin
+-tubulin
+-desmin
+-keratin
+
+#What kind of connective tissue surrounds individual muscle fibers?
++endomysium
+-perimysium
+-epimysium
+-perineurium
+-epineurium
+
+#What kind of connective tissue surrounds group or bundles of muscle fibers?
++epimysium
+-perimysium
+-endomysium
+-perineurium
+-epineurium
+
+#What kind of connective tissue surrounds a collection of fascicles that constitutes the muscle?
++perimysium
+-epimysium
+-endomysium
+-perineurium
+-epineurium
+
+#According to color what kind of muscle fibers are present?
++white, red and intermediate
+-white, black and intemediate
+-red, blue and intermediate
+-pinkish, purple and intermediate
+-blue , white and intermediate
+
+#Identify oxygen-binding protein of muscle tissue.
++myoglobin
+-hemoglobin
+-immunoglobulin
+-a globin
+-b globin
+
+#What kind of microfilaments forms I band?
++actin
+-actin and myosin
+-keratin and actin
+-tropomyosin and myosin
+-troponin
+
+#What kind of microfilaments forms A band?
++actin and myosin
+-actin
+-keratin and actin
+-tropomyosin and myosin
+-troponin
+
+#What is the repetitive functional subunit of the contractile apparatus?
++sarcomere
+-sarcolemma
+-sarcoplasmic reticulum
+-triad
+-dyads
+
+#What is called the distance from Z disc to another Z disc?
++sarcomere
+-sarcolemma
+-sarcoplasmic reticulum
+-triad
+-dyads
+
+#Which structure is equal to Z disc in smooth muscles?
++dense body
+-calmodulin
+-caveolae
+-myosin and actin
+-non of them
+
+#What kind of organelle is responsible for the sequestration of Ca2+ions?
++smooth endoplasmic reticulum
+-rough endoplasmic reticulum
+-Golgi apparatus
+-proteosomes and peroxisomes
+-mitochondria
+
+#Which portion corresponds to a region with only the rodlike portions of the myosin molecule and no thin filaments?
++H zone
+-A band
+-I band
+-Z disc
+-B zone
+
+#Which protein forms complex of three subunits: TnT, TnC, and TnI, ?
++troponin
+-tropomyosin
+-myomesin
+-M line
+-titin
+
+#Which protein forms a coil of two polypeptides chains located in the groove between the two twisted actin strands?
++tropomyosin
+-troponin
+-myomesin
+-M line
+-titin
+
+#Which protein supports the thick myofilaments and connects them to the Z disc?
++titin
+-troponin
+-myomesin
+-M line
+-tropomyosin
+
+#What is triad?
++complex of a T-tubule with two terminal cisternae
+-complex of three terminal cisternae
+-complex of a three T-tubules
+-the complex of a rough, smooth endoplasmic reticulum and Golgi apparatus
+-nucleus, cell membrane and cyplasm
+
+#Which muscles belong to slow oxidative muscle fibers?
++Postural muscles of back
+-Major muscles of legs
+-Extraocular muscles
+-muscles of visceral organs
+-all of them
+
+#Which muscles belong to fast oxidative-glycolitic fibers?
++Major muscles of legs
+-Postural muscles of back
+-Extraocular muscles
+-muscles of visceral organs
+-all of them
+
+#Which muscles belong to fast glycolitic fibers?
++Extraocular muscles
+-Postural muscles of back
+-Major muscles of legs
+-muscles of visceral organs
+-all of them
+
+#Identify the part of cardiac muscle tissue that is responsible for myocardial cells joining.
++intercalated discs
+-triad
+-dyads
+-endomysium
+-perimysium
+
+#What kind of structures compose intercalated discs?
++desmosomes, fascia adherens, gap junctions
+-gap junctions and desmosomes
+-occluding junction, fascia adherens
+-hemidesmosomes, gap junctions, desmosomes
+-fascia adherens, hemidesmosomes, gap junctions
+
+#Dyads usually seen in :
++cardiac muscles
+-skeletal muscles
+-smooth muscles
+-visceral organs
+-uterine muscles
+
+#Triads found in:
++skeletal muscles
+-cardiac muscles
+-smooth muscles
+-visceral organs
+-heart tissue
+
+#Triads found in:
++hand muscles
+-uterine muscles
+-cardiac muscles
+-intestinal muscles
+-gastric muscles
+
+#Which of the following is not essential for muscle contaction?
++tubulin
+-actin and myosin
+-ATP
+-Ca2+
+-troponin
+
+#The skeletal muscle fibers contain all of the following except:
++B band
+-A band
+-I band
+-H zone
+-M line
+
+#The slow oxidative muscle fibers are characterized by :
++rich in mitochondria
+-fast contaction
+-rich in glycogen
+-absence of myoglobin
+-contain cilia
+
+#Which fiber type gets its energy primarily from glycogen?
++fast glycolitic fibers
+-slow oxidative fibers
+-fast oxidative-glycolytic fibers
+-non of them
+-Postural muscles of back
+
+#What is line that bisects the dark band in muscle?
++M line
+-A band
+-I band
+-Z disc
+-B line
+
+#What is a receptor in muscle?
++Neuromuscular spindle
+-Neurotransmitter
+-Motor neuron
+-Motor unit
+-Motor end plate
+
+#Which of the following is composed of smooth muscle?
++Walls of the visceral organs
+-Biceps muscle
+-Tongue
+-Upper esophagus
+-Heart
+
+#What is actin?
++microfilament
+-mycrotubules
+-intermediate filament
+-myosin
+-inclusions
+
+#What is myosin?
++microfilament
+-mycrotubules
+-intermediate filament
+-actin
+-inclusions
+
+#Which characteristic is unique to cardiac muscle?
++Often branched
+-Contain centrally located nuclei
+-Striated
+-Lack T-tubules
+-Multinucleated
+
+#In smooth muscle calcium released by the smooth ER initiates contraction binding to what protein?
++Calmodulin
+-Actin
+-Tropomyosin
+-myosin light chain kinase
+-Desmin
+
+#A 5-year-old boy sustains a small tear in his gastrocnemius muscle when he is involved in a bicycle accident. Regeneration of the muscle will occur through which of the following mechanisms?
++Differentiation of muscle satellite cells
+-Dedifferentiation of muscle cells into myoblasts
+-Fusion of damaged myofibers to form new myotubes
+-Hyperplasia of existing muscle fibers
+-Differentiation of fibroblasts to form myoblasts
+
+#A 66-year-old man who lives alone has a severe myocardial infarction and dies during the night. The medical examiner’s office is called the following morning and describes the man’s body as being in rigor mortis. This state of rigor mortis is due to which one of the following?
++Absence of ATP preventing detachment of the myosin heads from actin
+-Increased lactic acid production
+-Failure to disengage tropomyosin and troponin from the myosin active sites
+-Enhanced retrieval of Ca2+
+-Inhibition of Ca2+leakage from the extracellular fluid and sarcoplasmic
+
+#In one type of muscle, numerous gap junctions, desmosomes, and adherens junctions are specifically localized in which structures?
++Intercalated discs
+-Neuromuscular spindles
+-Sarcomeres
+-Dense bodies
+-Myofilaments
+
+#Identify the organ that propels blood through the system.
++heart
+-lymphatic vessels
+-veins
+-kidney
+-thymus
+
+#what kind of vessels efferent from the heart becomes smaller as they branch into the various organs, and carry blood to the tissue?
++arteries
+-veins
+-lymphatics
+-capillaries
+-postcapillary venule
+
+#Identify vessels that are responsible for O2, CO2, nutrient, and waste product exchange between blood and tissue.
++capillaries
+-arteries
+-veins
+-lymphatic vessels
+-postcapillary venule
+
+#What kind of vessels constitute microvasculature?
++arterioles, capillaries, venules
+-arteries and veins
+-only capillary bed
+-only lymphatics
+-heart, arteries and veins
+
+#What kind of epithelium forms endothelim?
++simple squamos epithelium
+-simple cuboidal epithelium
+-simple columnar epithelium
+-stratified squamous nonkeratinized
+-stratified squamous keratinized
+
+#Which heart layer comprises the heart's impulse-conducting system?
++sunendocardium and myocardium
+-endocardium
+-pericardium
+-epicardium
+-all of them
+
+#Which heart layer corresponds to the visceral layer of the pericardium?
++epicardium
+-myocardium
+-endocardium
+-cardiac skeleton
+-subendocardium
+
+#What kind of structure separates the musculature of the atria from the ventricles, forming part of interventricular and interatrial septa, extending into the valve cusps and the chordae tendinae to which they are attached?
++cardiac skeleton
+-endocardium
+-myocardium
+-subendocardium
+-lymphatics
+
+#What kind of structure surrounds, anchors, and supports all heart valves?
++cardiac skeleton
+-endocardium
+-myocardium
+-subendocardium
+-lymphatics
+
+#What kind of structure helps to coordinate the heartbeat by acting as electrical insulation between the atria and ventricles?
++cardiac skeleton
+-endocardium
+-myocardium
+-subendocardium
+-lymphatics
+
+#What kind of cells forms impulse conducting system of the heart?
++modified cardiac muscle cells
+-endothelium
+-mesothelium
+-contractile cardiac muscle fibers
+-Purkinje fibers
+
+#What kind of cells generate and conduct waves of depolirization which stimulate rhytmic contarctions
++modified cardiac muscle cells
+-endothelium
+-mesothelium
+-contractile cardiac muscle fibers
+-Purkinje fibers
+
+#What kind of substances released by endothelium maintains nontrombogenic surface?
++heparin, tissue plasminogen activator, and von Willebrand factor
+-angiotensin-converting enzyme, nitric oxide
+-renin, bradykinin, prostacyclin
+-gastrin, motilin, VIP
+-somatostatin, serotonin, glucagon
+
+#What kind of substances released by endothelium are responsible for vasodilatation?
++nitric oxide and prostacyclin
+-heparin, tissue plasminogen activator, and von Willebrand factor
+-renin, bradykinin, prostacyclin
+-gastrin, motilin, VIP
+-angiotensin-converting enzyme, nitric oxide
+
+#What kind of substances are released by endothelium responsible for vasocontriction?
++endothelin-1, angiotensin-converting enzyme
+-heparin, tissue plasminogen activator, and von Willebrand factor
+-renin, bradykinin, prostacyclin
+-gastrin, motilin, VIP
+-nitric oxide and prostacyclin
+
+#Which process identifies the formation of the vascular system from embryonic mesenchyme?
++vasculogenesis
+-angiogenesis
+-embryogenesis
+-thrombogenesis
+-gluconeogenesis
+
+#Which process identifies the formation of the vascular system from small existing vessels?
++angiogenesis
+-vasculogenesis
+-embryogenesis
+-thrombogenesis
+-gluconeogenesis
+
+#What kind of fiber provides the resiliency required for the vascular wall to expand under pressure?
++elastic fibers
+-reticular fibers
+-collagen fibers
+-mixed fibers
+-artificial fibers
+
+#Which vessel layer consists chiefly of concentric layers of helically arranged smooth muscle cells?
++tunica media
+-tunica intima
+-tunica adventitia
+-tunica serosa
+-tunica mucosae
+
+#Which vessel layer contains vasa vasorum?
++tunica adventitia
+-tunica media
+-tunica intima
+-tunica serosa
+-tunica mucosae
+
+#What kind of sensory structure monitors arterial blood pressure?
++carotid sinuses
+-chemoreseptors
+-adrenal sinuses
+-nasal sinuses
+-Pacinian corpuscle
+
+#What kind of sensory structure monitors blood CO2, O2, and as well as its pH?
++carotid bodies
+-chemoreseptors
+-adrenal sinuses
+-carotid sinuses
+-Pacinian corpuscle
+
+#Which organ contains venous portal system?
++liver
+-spinal cord
+-kidney
+-eye
+-uterus
+
+#Which organ contains venous portal system?
++hypothalamus-hypophyseal tract
+-spinal cord
+-kidney
+-eye
+-uterus
+
+#Which organ contains arterial portal system?
++kidney
+-hypothalamus-hypophyseal tract
+-liver
+-spinal cord
+-uterus
+
+#What kind of capillary is present in the liver?
++sinusoidal
+-continuous
+-fenestrated
+-obligated
+-obturated
+
+#What kind of capillary is present in the kidney?
++fenestrated
+-continuous
+-sinusoidal
+-obligated
+-obturated
+
+#What kind of capillary is present in connective tissue?
++continuous
+-fenestrated
+-sinusoidal
+-obligated
+-obturated
+
+#Which type of vessel regulates blood flow into the capillaries, by precapillary sphincters?
++metarteriole
+-arteriole
+-adrenal sinuses
+-venous shunts
+-venous valves
+
+#Which organ is abundant with arteriovenous shunts?
++skin
+-heart
+-brain
+-kidney
+-liver
+
+#Identify part of the cardiovascular system where happens diapedesis.
++postcapillary venules
+-continuous capillaries
+-muscular venules
+-collecting venules
+-arteriovenous shunts
+
+#Identify the part of the cardiovascular system where arterioles can bypass the capillary networks and connect directly to venules.
++arteriovenous shunts
+-continuous capillaries
+-muscular venules
+-collecting venules
+-postcapillary venules
+
+#Which type of vessel contains valves?
++large and medium veins
+-muscular and elastic arteries
+-collecting and postcapillary venules
+-continuous and discontinuous capillaries
+-venous portal system and arteriovenous shunts
+
+#What kind of vessels contains liquid with lightly staining proteins, leukocytes but does not normally contain red blood cells?
++lymph vessels
+-arteries
+-veins
+-capillaries
+-arteriovenous shunts
+
+#Vasa vasorum serve a function analogous to that of which of the following?
++Coronary arteries
+-Valves
+-Basal lamina
+-Arterioles
+-Endothelial diaphragms
+
+#Which organs contain discontinuous capillaries?
++liver, bone marrow, spleen
+-kidney, intestinal wall, choroid plexus
+-muscle, connective tissue, lungs
+-nervous tissue, lungs, exocrine glands
+-connective tissue and nervous tissue
+
+#Which organs contain fenestrated capillaries?
++kidney, intestinal wall, choroid plexus
+-liver, bone marrow, spleen
+-muscle, connective tissue, lungs
+-nervous tissue, lungs, exocrine glands
+-connective tissue and nervous tissue
+
+#Which organs contain fenestrated capillaries?
++muscle, connective tissue, lungs
+-liver, bone marrow, spleen
+-kidney, intestinal wall, choroid plexus
+-kidney, spleen
+-non of them
+
+#Identify the cells that surround continuous capillaries and postcapillary venules and help regulate blood flow.
++pericytes
+-endothelial cells
+-microglial cells
+-Herring bodies
+-glomus cells
+
+#What kind of vessels might be damaged by atherosclerosis?
++elastic arteries and large muscular arteries
+-large and medium veins
+-all type capillaries
+-lymphatic vessels
+-cardicac muscle tissue
+
+#Identify immunity which is evolutionarily older and provide nonspecific response.
++innate immunity
+-adaptive immunity
+-acquaired immunity
+-passive immunity
+-vaccine immunity
+
+#Identify primary lymphoid organs.
++thymus, bone marrow
+-bone marrow, MALT
+-MALT, thymus
+-Spleen, MALT
+-lymph node and lymphatic nodules
+
+#Identify secondary lymphoid organs.
++lymph nodes, spleen, MALT
+-bone marrow, MALT
+-MALT, thymus
+-thymus, bone marrow
+-bone marrow, lymphoid nodules
+
+#Identify a major parts of innate immunity.
++skin, HCl, defensins
+-T and B lymphocytes
+-spleen and MALT
+-antibodies
+-T helpers and T killers
+
+#Identify a major parts of adaptive immunity.
++T and B lymphocytes
+-skin, HCl, defensins
+-lysozyme, Interferons
+-defensins, complement
+-lysozyme, HCl
+
+#How do cells in the immune system communicate with each other?
++via cytokines
+-via neurotransmitters
+-via action potential
+-via HCl
+-they do not communicate with each other
+
+#What kind of substances are responsible for stimulation or suppressions of lymphocytes activities in adaptive immunity?
++interleukins
+-neurotransmitters
+-interferons
+-lysozyme
+-enzymes
+
+#Which part of antigen usually recognaized by immune cells?
++epitopes
+-nucleus
+-enzymes
+-toxins
+-hormones
+
+#What kind of cells produces antibody?
++plasma cells
+-macrophages
+-T lymphocytes
+-neutrophils
+-basophils
+
+#Which type of antibody crosses placental barrier into the fetal circulation?
++IgG
+-IgE
+-IgA
+-IgD
+-IgM
+
+#What kind of antibody usually presents in mucosae of digestive, respiratory and reproductive tracts?
++IgA
+-IgE
+-IgG
+-IgD
+-IgM
+
+#Which type of antibody produced in body as an initial response to an antigen?
++IgM
+-IgE
+-IgG
+-IgD
+-IgA
+
+#Which type antibody produced against allergens?
++IgE
+-IgM
+-IgG
+-IgD
+-IgA
+
+#Which type of antibody acts as antigen receptors in triggering B-cell activation?
++IgD
+-IgF
+-IgG
+-IgE
+-IgA
+
+#What kind of cells do contain on their surfaces MHC class I?
++all nucleated cells
+-all anucleated cells
+-just macrophages, dendritic cells
+-just B and T lymphocyes
+-non of them
+
+#What kind of cells do contain on their surfaces MHC class II?
++macrophages, dendritic cells, B lymphocytes
+-all anucleated cells
+-all nucleated cells
+-just B and T lymphocyes
+-non of them
+
+#Identify antigen-presenting cells?
++macrophages, dendritic cells, B lymphocytes
+-all anucleated cells
+-all nucleated cells
+-just B and T lymphocyes
+-non of them
+
+#Which type of T lymphocytes contains CD4 surface proteins?
++T helper
+-T killer
+-T suppressor
+-Nk cells
+-non of them
+
+#Which type of T lymphocytes contains CD8+surface proteins?
++T killer
+-T helper
+-T suppressor
+-Nk cells
+-B lymphocytes
+
+#Which type of T lymphocytes binds with MHC class II proteins?
++T helper
+-T killer
+-T suppressor
+-Nk cells
+-B lymphocytes
+
+#Which type of T lymphocytes binds with MHC class I proteins?
++T killer
+-T helper
+-T suppressor
+-Nk cells
+-B lymphocytes
+
+#What kind of cells do form primary and secondary lymphoid nodule?
++B lymphocytes and plasma cells
+-T killer and T helper
+-macrophages and T lymphocytes
+-Nk cells
+-dendritic cells and T killer cells
+
+#What kind of cell provides cell-mediated immunity?
++T lymphocyte
+-B lymphocyte
+-complement protein
+-viruses and toxins
+-RBC and platelets
+
+#What kind of cell provides humoral immunity?
++B lymphocyte
+-T lymphocyte
+-complement protein
+-viruses and toxins
+-RBC and platelets
+
+#Which organ acts as a induction of central tolerance?
++thymus
+-bone marrow
+-MALT
+-spleen
+-lymph node and lymphatic nodules
+
+#What kind of cells form cytoreticulum?
++thymic epithelial cells
+-reticular cells
+-T lymphocytes
+-B lymphocytes
+-dendritic cells and T killer cells
+
+#What kind of structure releases cytokines that promote the development of regulatory T cells for peripheral tolerence?
++Hassal corpuscle
+-Pacinian corpuscle
+-Meissner corpuscle
+-DA Vinci corpuscle
+-non of them
+
+#Which part of the thymus is responsible for positive selection?
++cortex
+-medulla
+-capsule
+-cytoreticulum
+-primary lobules
+
+#Which part of the thymus is responsible for negative selection?
++medulla
+-cortex
+-capsule
+-cytoreticulum
+-primary lobules
+
+#What kind of structures comprise The MALT?
++lymphocytes, IgA-secreting plasma cells, APCs, lymphoid nodules
+-skin, HCl, defensins
+-spleen and thymus
+-bone marrow and spleen
+-lymph node and spleen
+
+#How many % cells survive selection process in thymus?
++2 %
+-10 %
+-20%
+-6%
+-15%
+
+#What kind os structure belongs to MALT?
++tonsils, Peyer patches, appendix
+-spleen and tonsils
+-thymus, lymph nodes
+-lymph nodes and lymphoid nodules
+-spleen and thymus
+
+#What kind of cell covers the lymphoid nodules of Peyer patches?
++M cells
+-G cells
+-D cells
+-Z cells
+-F cells
+
+#What kind of structure present in the cortex of lymph node ?
++lymphoid nodules
+-red pulp
+-white pulp
+-high endothelial venules
+-medullary sinuses
+
+#What is the term for the entire lymphatic region of the spleen?
++white pulp
+-red pulp
+-cords of Billroth
+-trabeculae
+-medullary sinuses
+
+#Which structure is partly encapsulated and covered by nonkeratinized stratified squamous epithelium?
++Palatine tonsil
+-Appendix
+-Lymph node
+-Peyer’s patch
+-Thymic (Hassal’s) corpuscle
+
+#Recycling of iron and heme, the major complex containing iron, occurs most actively in which lymphoid organ(s)/tissue(s)?
++Spleen
+-Lymph node
+-Appendix
+-Palatine tonsil
+-Thymic (Hassal’s) corpuscle
+
+#Many immune-related cellular activities are often impaired in aged patients. Which lymphoid organ(s) normally develop less functionality and increasing amounts of adipose tissue with age?
++Thymus
+-Splenic white pulp
+-Splenic red pulp
+-Palatine tonsil
+-Peyer’s patch
+
+#Identify organ that belongs to MALT.
++Palatine tonsil
+-Thymus
+-spleen
+-lymph nodes and lymphoid nodules
+-adrenal gland
+
+#Which of the following is responsible for humoral immunity?
++B lymphocytes
+-T lymphocytes
+-Basophils
+-neutrophils
+-Macrophages
+
+#What kind of substance is released from endocrine glands?
++hormones
+-cytokines
+-enzymes
+-interferone
+-tripsinogen
+
+#What kind of tissue forms endocrine glands?
++epithelial tissue
+-connective tissue
+-muscular tissue
+-nervous tissue
+-mucoid tissue
+
+#What kind of gland consists of neurohypophysis and adenohypophysis?
++pituitary gland
+-thyroid gland
+-ovaries and testes
+-adrenal gland
+-parathyroid gland
+
+#Which part of adenohypophysis wraps around the infundibulum?
++pars tuberalis
+-pars distalis
+-pars intermedia
+-neurohypophysis
+-hypothalamus
+
+#What kind of hormones are secreted by gonadotrophs?
++FSH and LH
+-Testosteron and Androgen
+-Epinephrin and Norepinephrin
+-ADH and ACTH
+-T3 and T4
+
+#What kind of cells belongs to chromophobes?
++stem cells, undifferenciated progenitor cells, degranulated cells
+-gonadotrophs
+-somatotrophs
+-corticotrophes
+-lactotrophes
+
+#What kind of cells release melanocytes-stimulating hormones?
++corticotrophes
+-gonadotrophs
+-somatotrophs
+-stem cells, undifferenciated progenitor cells, degranulated cells
+-lactotrophes
+
+#What kind of hormone increases the secretion of prolactin?
++oxytocin
+-Testosteron and Androgen
+-Epinephrin and Norepinephrin
+-ADH and ACTH
+-T3 and T4
+
+#What kind of gland contains 100,000 unmyelinated axons?
++neurohypophysis
+-pineal body
+-adenohypophysis
+-thyroid gland
+-adrenal gland
+
+#What kind of glial cells are present in neurohypopysis?
++pituicytes
+-oligodendrocytes
+-astrocytes
+-Schwan cells
+-microglial cells
+
+#What kind of structure is Herring bodies?
++axonal dilation
+-rough endoplasmic reticulum
+-smooth endoplasmic reticulum
+-dendritic spines
+-synapes
+
+#What kind of hormones are released from neurohypophysis?
++ADH and oxytocin
+-Testosteron and Androgen
+-T3 and T4
+-Epinephrin and Norepinephrin
+-ADH and ACTH
+
+#Which type of cells constitute about half of the cells of pars distalis in humans?
++somatotrophs
+-lactotrophs
+-gonadothrophs
+-thyrotrophs
+-corticothrophs
+
+#Which type of cells produce two types of hormones?
++gonadothrophs, corticotrophs
+-lactotrophs, somatotrophs
+-somatotrophs
+-thyrotrophs
+-adrenotrophs
+
+#What kind of cells do produce FSH and LH?
++gonadothrophs
+-lactotrophs
+-somatotrophs
+-thyrotrophs
+-corticothrophs
+
+#What kind of cells are present in pars tuberalis of adenohypophysis?
++gonadothrophs
+-lactotrophs
+-somatotrophs
+-thyrotrophs
+-corticothrophs
+
+#What kind of hormone increases melanocyte activity?
++MSH
+-FSH
+-LH
+-ADH and ACTH
+-Thyrotropin
+
+#Which part of adenohypophysis is responsible for production melanocyte-stimulating hormone?
++pars intermedia
+-pars tuberalis
+-pars distalis
+-pars inferior
+-pars superior
+
+#Which part of pituitary gland contains some 100,000 unmyelinated axons?
++neurohypophysis
+-adenohypophysis
+-cortex of pituitary gland
+-medulla of pituitary gland
+-pars tuberalis of adenohypophysis
+
+#What kind of hormones are stored in Herring bodies?
++ADH and oxytocin
+-FSH and LH
+-MSH and ACTH
+-Thyrotropin
+-Somatotropin and epinephrin
+
+#What type of hormone increases permeability of the renal collecting ducts to water to water so that more water reabsorbed?
++ADH (vasopressin)
+-oxytocin
+-MSH and ACTH
+-Thyrotropin
+-Somatotropin and epinephrin
+
+#Deficiency of which hormone leads to diabetes insipidus?
++ADH (vasopressin)
+-oxytocin
+-MSH and ACTH
+-Thyrotropin
+-Somatotropin and epinephrin
+
+#Identify the hormone that stimulates contraction of the uterine smooth muscle during chilbirth.
++oxytocin
+-ADH (vasopressin)
+-MSH and ACTH
+-Thyrotropin
+-Somatotropin and epinephrin
+
+#Which part of adrenal gland derived from neural crest cells?
++medualla
+-cortex
+-capsule
+-right lobe
+-roof of adrenal gland
+
+#Which organelles take part in the synthesis of hormones in adrenal glands?
++SER and mitochondria
+-only SER
+-only mitochondria and peroxisomes
+-RER and SER
+-mitochondria and proteasomes
+
+#Identify the hormone which acts to stimulate Na+reabsorption in the distal convoluted tubules.
++aldosterone
+-progesteron
+-cortisol
+-FSH and ADH
+-MSH and ACTH
+
+#Identify the hormone which affects carbohydrates metabolism by stimulating gluconeogenesis in many cells and glycogen synthesis in the liver.
++cortisol
+-progesteron
+-parathormone
+-aldosterone
+-weak androgens
+
+#Identify the hormone which suppresses many immune functions and can induce fat mobilization and muscle proteolysis.
++cortisol
+-progesteron
+-calcitonin
+-aldosterone
+-weak androgens
+
+#Which part of adrenal gland produce dehydroepiandrosterone that is converted to testosterone in both men and women?
++zona reticularis
+-zona glomerulosa
+-zona fasciculata
+-medulla of adrenal gland
+-all of them
+
+#Which hormone increases heart rate, dilates bronchioles, and dilates arteries of cardiac and skeletal muscle?
++epinephrine
+-norepinephrin
+-cortisol
+-aldosteron
+-progesteron
+
+#Which hormone constricts vessels of the digestive system and skin, increasing blood flow to the heart, muscles, and brain?
++norepinephrin
+-epinephrine
+-cortisol
+-aldosterone
+-progesteron
+
+#What kind of cell produces epinephrin and norepinephrine?
++chromaffin cells
+-gonadothrophs, corticotrophs
+-lactotrophs, somatotrophs
+-zona glomerulosa
+-zona reticularis
+
+#What kind of hormone is produced by A cells of pancreatic islets?
++glucagon
+-insulin
+-somatostatin
+-pancreatic polypeptide
+-estrogen
+
+#What kind of hormone is produced by B cells of pancreatic islets?
++insulin
+-glucagon
+-somatostatin
+-pancreatic polypeptide
+-aldosterone
+
+#Which type of hormone increases blood glucose content ?
++glucagon
+-insulin
+-somatostatin
+-pancreatic polypeptide
+-aldosterone
+
+#Which type of hormone acts on several tissues to cause entry of glucose into cells and promotes a decrease of blood glucose content?
++insulin
+-glucagon
+-somatostatin
+-pancreatic polypeptide
+-aldosterone
+
+#Which hormone helps control the basal metabolic rate in cells throughout the body?
++T3 and T4
+-FSH and LH
+-ADH and ACTH
+-MSH and oxytocin
+-PTH
+
+#Identify the endocrine gland in which a large quantity of secretory product is stored.
++thyroid gland
+-adrenal gland
+-pituitary gland
+-pineal body
+-thymus
+
+#Identify the endocrine gland that consists from follicles of variable diameter, each with simple epithelium and a central lumen densely filled with gelatinous acidophilic colloid.
++thyroid gland
+-adrenal gland
+-pituitary gland
+-pineal body
+-thymus
+
+#Which type of hormone regulates blood calcium level?
++PTH
+-T3 and T4
+-ADH and ACTH
+-FSH and LH
+-MSH and oxytocin
+
+#What kind of glial cell lines ventricles of brain?
++ependimal cells
+-astrocytes
+-microglial cells
+-Schwan cells
+-oligodendrocytes
+
+#What kind of glial cells take a part in formation of blood brain barrier?
++astrocytes
+-ependimal cells
+-microglial cells
+-Schwan cells
+-oligodendrocytes
+
+#What kind of glial cells form myelin sheat in CNS?
++oligodendrocytes
+-Schwan cells
+-microglial cells
+-astrocytes
+-ependimal cells
+
+#What kind of glial cells form myelin sheat in PNS?
++Schwan cells
+-oligodendrocytes
+-microglial cells
+-astrocytes
+-ependimal cells
+
+#What kind of glial cells produce CSF?
++ependimal cells
+-oligodendrocytes
+-microglial cells
+-astrocytes
+-Schwan cells
+
+#What kind of glial cells covers each large neuronal cell body in the ganglia of the PNS?
++Satellite cells
+-oligodendrocytes
+-microglial cells
+-astrocytes
+-Schwan cells
+
+#What kind of glial cells are derived from monocytes and provide defense for CNS?
++microglial cells
+-oligodendrocytes
+-Satellite cells
+-astrocytes
+-Schwan cells
+
+#What kind of neuron has one axon and one dendrite?
++bipolar neuron
+-multipolar neuron
+-unipolar neuron
+-anaxonic neuron
+-pseudounipolar neuron
+
+#What kind of neuron has one axon and multiple dendrites?
++multipolar neuron
+-bipolar neuron
+-unipolar neuron
+-anaxonic neuron
+-pseudounipolar neuron
+
+#What is Nissle bodies?
++RER+polyribosomes
+-RER+SER
+-proteosomes+peroxisomes
+-Golgi apparatus+mitochondria
+-nucleus+cell membrane
+
+#Which type of neuron's process is the principal signal reception?
++dendrite
+-axon
+-axon hillock
+-axon terminal
+-Nissel body
+
+#What kind of structure has the next characteristic: dynamic membrane protrusions along the small dendritic branches?
++dendritic spines
+-dendritic pseudopods
+-axon hillock
+-axon terminal
+-Nissel body
+
+#Which part of the neuron is responsible for the generation of action potential?
++axon hillock
+-axon terminal
+-dendritic spines
+-soma
+-terminal bouton
+
+#Which of the following structures is responsible for conducting electrical signals away from the neuronal cell body?
++Axon
+-Dendrite
+-Synapse
+-Myelin sheath
+-terminal bouton
+
+#Which of the following cells in the nervous system is responsible for supporting and nourishing neurons?
++Astrocytes
+-Oligodendrocytes
+-Microglia
+-Schwann cells
+-ependimal cells
+
+#The myelin sheath is primarily composed of:
++Oligodendrocytes and Schwann cells
+-Astrocytes
+-Neuronal cell bodies
+-microglial cells
+-ependimal cells
+
+#Which of the following cells are responsible for the phagocytosis of cellular debris and pathogens in the nervous system?
++Microglia
+-Oligodendrocytes
+-Schwann cells
+-Astrocytes
+-ependimal cells
+
+#Which of the following describes a collection of neuronal cell bodies outside the central nervous system (CNS)?
++Ganglion
+-Nucleus
+-Tract
+-Axon
+-nerve fibers
+
+#Which of the following is responsible for the transmission of signals across the synapse to another neuron or target cell?
++Axon terminal
+-Myelin sheath
+-Dendrite
+-Node of Ranvier
+-Axon hillock
+
+#The specialized junction between two neurons where electrical or chemical signals are transmitted is called a:
++Synapse
+-Node of Ranvier
+-Axon hillock
+-Neurotransmitter
+-Ganglion
+
+#The type of neuronal processes that receive signals from other neurons and transmit them toward the neuronal cell body are called:
++Dendrites
+-Axons
+-Synapses
+-Myelin sheaths
+-Ganglion
+
+#The small gap between the presynaptic and postsynaptic membranes is called the:
++Synaptic cleft
+-Neurotransmitter
+-Synaptic terminal
+-Synaptic vesicle
+-Myelin sheaths
+
+#The neurotransmitters are stored within synaptic vesicles in the:
++Presynaptic membrane
+-Postsynaptic membrane
+-Synaptic cleft
+-Axon hillock
+-Myelin sheaths
+
+#The process by which an action potential in the presynaptic neuron leads to the release of neurotransmitters into the synaptic cleft is known as:
++Exocytosis
+-Excitation
+-Repolarization
+-Reuptake
+-depolarization
+
+#Which type of neuron is responsible for transmitting signals from sensory receptors to the central nervous system?
++Sensory neurons
+-Motor neurons
+-interneurons
+-Projection neurons
+-all of them
+
+#Which type of neuron is responsible for transmitting signals from the central nervous system to muscles or glands?
++Motor neurons
+-Sensory neurons
+-interneurons
+-Projection neurons
+-anaxonic
+
+#Which type of neuron is found in the retina of the eye and is involved in visual signal processing?
++bipolar neuron
+-unipolar neuron
+-pseudounipolar neuron
+-multipolar neuron
+-anaxonic
+
+#Which type of neuron has a single process that divides into two branches, functioning as both an axon and a dendrite?
++Pseudounipolar neuron
+-unipolar neuron
+-bipolar neuron
+-multipolar neuron
+-anaxonic
+
+#Which type of neuron is responsible for connecting and transmitting signals between other neurons within the central nervous system?
++Interneurons
+-Projection neurons
+-Sensory neurons
+-Motor neurons
+-non of them
+
+#Which type of neuron is characterized by having a single, short process extending directly from the cell body?
++Unipolar neuron
+-Bipolar neuron
+-Multipolar neuron
+-Pseudounipolar neuron
+-anaxonic
+
+#Which type of neuron is found in the olfactory system and is involved in the sense of smell?
++Sensory neurons
+-Motor neurons
+-Interneurons
+-Projection neurons
+-Pseudounipolar neuron
+
+#Which of the following neurotransmitters are associated with the inhibitory functions of the nervous system?
++GABA and glycine
+-Serotonin
+-Dopamine
+-Glutamate
+-a and b
+
+#Which of the following types of synapses involve the connection between the axon terminal of one neuron and the dendritic spine of another neuron?
++Axodendritic synapse
+-Axosomatic synapse
+-Axoaxonic synapse
+-Dendrodendritic synapse
+-Axoglial synapse
+
+#Which of the following types of synapses involve the connection between the axon terminal of one neuron and the cell body (soma) of another neuron?
++Axosomatic synapse
+-Axodendritic synapse
+-Axoaxonic synapse
+-Dendrodendritic synapse
+-Axoglial synapse
+
+#Which of the following molecular motors are primarily involved in retrograde transport?
++Dyneins
+-Kinesins
+-Actins
+-Myosins
+-keratins
+
+#Which of the following structures are responsible for generating and propagating electrical signals in a neuronal cell?
++Axon
+-soma
+-cell body
+-Dendrites
+-Synaptic terminals
+
+#Which of the following types of transport involve movement of cellular components away from the cell body?
++Anterograde transport
+-Retrograde transport
+-Exocytosis
+-Dendritic transport
+-all of them
+
+#Which of the following types of transport involve movement of cellular components towards the cell body?
++Retrograde transport
+-Anterograde transport
+-Exocytosis
+-Dendritic transport
+-non of them
+
+#Which of the following molecular motors are involved in axonal transport?
++Kinesins and Dyneins
+-Myosins
+-Actins
+-Cadherins
+-keratins
+
+#Which of the following molecular motors are primarily involved in anterograde transport?
++Kinesins
+-Dyneins
+-Actins
+-Myosins
+-keratins
+
+#Which kind of organ is a largest single organ in human body?
++Skin
+-Liver
+-Brain
+-Stomach
+-Kidneys
+
+#What kind of epithelium lines the skin?
++stratified squamous keratinized epithelium
+-stratified squamous nonkeratinized epithelium
+-psedostratified columnar epithelium
+-tharnsitional epithelium
+-simple squamous epithelium
+
+#What kind of tissue constitutes subcutaneous layer?
++loose connective tissue+adipose tissue
+-dense regular connective tissue+loose connective tissue
+-loose connective tissue+smooth muscle cells
+-cartilage+dense regular connective tissue
+-dense irregular connective tissue+unicellular glands
+
+#Identify the pigment-producing cell of the skin.
++melanocytes
+-Langerhans cells
+-keratinocytes
+-Merkel cells
+-Kupfer cells
+
+#Identify the antigen-presenting cell of the skin.
++Langerhans cells
+-melanocytes
+-keratinocytes
+-Merkel cells
+-Kupfer cells
+
+#Identify the tactile epithelial cell of the skin.
++Merkel cells
+-melanocytes
+-keratinocytes
+-Langerhans cells
+-Kupfer cells
+
+#How many layers of epidermis are present in thick skin?
++5
+-4
+-3
+-2
+-6
+
+#Which layer of epidermis is absent in thin skin?
++stratum lucidum
+-stratum corneum
+-stratum basale
+-stratum spinosum
+-stratum granulosum
+
+#Identify examples for thick skin.
++palms and soles
+-eyelids and cheeks
+-shoulder and neck
+-back and eyelid
+-all of them
+
+#Which layer of skin is avascular?
++epidermis
+-dermis
+-hypodermis
+-all of them
+-none of them
+
+#Which layer of epidermis characterized by intense mitotic activity and contains progenitor cells?
++stratum basale
+-stratum corneum
+-stratum lucidum
+-stratum spinosum
+-stratum granulosum
+
+#Identify location of friction blisters in skin?
++stratum basale
+-stratum corneum
+-stratum spinosum
+-stratum lucidum
+-stratum granulosum
+
+#Which layer of spidermis contains tonofibrils of intermediate filaments?
++stratum spinosum
+-stratum corneum
+-stratum basale
+-stratum lucidum
+-stratum granulosum
+
+#Which layer of epidermis contains keratohyaline granules?
++stratum granulosum
+-stratum corneum
+-stratum basale
+-stratum lucidum
+-stratum spinosum
+
+#What is the function of filaggrin?
++linking tonofibrils
+-linking microfilaments
+-dissolve tonofibrils
+-separate one keratinocyte from another
+-water barrier
+
+#What kind of substances are present in lamellar granules?
++lipids and glycolipids
+-carbohydrates
+-phospholipids
+-Ca2+and carbohydrates
+-lipids and glycoproteins
+
+#What is the function of lamellar granules?
++prevent water loss
+-linking tonofibrils
+-linking microfilaments
+-dissolve tonofibrils
+-separate one keratinocyte from another
+
+#Which layer of epidermis has the cells conataining only amorphus, fibrillar proteins with plasma membranes surrounded by the lipid rich layer?
++stratum corneum
+-stratum granulosum
+-stratum basale
+-stratum lucidum
+-stratum spinosum
+
+#Identify the color of eumelanin.
++brown or black
+-red or orange
+-blue or reddish
+-green or black
+-grey or white
+
+#Identify the color of pheomelanin.
++red
+-brown or black
+-blue or reddish
+-green or black
+-grey or white
+
+#Identify main enzyme that take a part in formation of melanin?
++tyrosinase
+-collagenase
+-tripsinogen
+-amilase
+-lipase
+
+#Which layers of epidermis is protected by melanin granules?
++stratum basale and spinosum
+-stratum spinosum and granulosum
+-startum granulosum and lucidum
+-stratum lucium and corneum
+-only stratum corneum
+
+#Which cell part is protected by melanin granules?
++nucleus
+-Golgi apparatus
+-RER and SER
+-cytoskelet
+-peroxisomes and proteasomes
+
+#Identify the cell that is responsible for gentle touch.
++Merkel cells
+-melanocytes
+-keratinocytes
+-Langerhans cells
+-Kupfer cells
+
+#Which part of the skin is abundant with Merkel cells.
++fingertips
+-eyelids and cheeks
+-arpmit
+-groin
+-back
+
+#Identify epidermal cell that is derived from monocyte.
++Langerhans cells
+-keratinocytes
+-Merkel cells
+-Melanocytes
+-Kupfer cells
+
+#Identify epidermal cell that s derived from neural crest cells.
++Melanocytes
+-keratinocytes
+-Merkel cells
+-Langerhans cells
+-Kupfer cells
+
+#Identify the cells that comprise an important defense against pathogens and environmental insults in skin.
++Langerhans cells
+-keratinocytes
+-Merkel cells
+-Melanocytes
+-Kupfer cells
+
+#What kind of tissue comprises papillary of dermis?
++loose connective tissue
+-dense irregular connective tissue
+-dense regular connective tisse
+-stratified squamous keratinized epithelium
+-adipose tissue
+
+#What kind of tissue comprises reticular layer of dermis?
++dense irregular connective tissue
+-loose connective tissue
+-dense regular connective tisse
+-stratified squamous keratinized epithelium
+-adipose tissue
+
+#What kind of microvasculature locates between papillary and reticular layers of dermis?
++subpapillary plexus
+-deep plexus
+-Auerbach plexus
+-Meissner plexus
+-arteriovenous anastomoses
+
+#What kind of microvasculature locates between reticular layer of dermis and subcutaneousr layers?
++deep plexus
+-subpapillary plexus
+-arteriovenous anastomoses
+-Auerbach plexus
+-Meissner plexus
+
+#Identify the structure that locates between two major plexuses of dermis.
++arteriovenous anastomoses
+-deep plexus
+-subpapillary plexus
+-Auerbach plexus
+-Meissner plexus
+
+#Which type of sensory receptor detects object's texture?
++Merkel cells
+-free nerve endings
+-root hair plexus
+-Pacinian corpuscle
+-Meissner corpuscle
+
+#Which type of sensory receptor detects high and low temperature?
++free nerve endings
+-Ruffini corpuscle
+-Krause end bulbs
+-Pacinian corpuscle
+-Meissner corpuscle
+
+#Which type of sensory receptor detects itching?
++free nerve endings
+-Ruffini corpuscle
+-Krause end bulbs
+-Pacinian corpuscle
+-Meissner corpuscle
+
+#Which type of sensory receptor detects pain?
++free nerve endings
+-Ruffini corpuscle
+-Krause end bulbs
+-Pacinian corpuscle
+-Meissner corpuscle
+
+#Which type of sensory receptor detects movement of the hair?
++root hair plexus
+-free nerve endings
+-Krause end bulbs
+-Pacinian corpuscle
+-Meissner corpuscle
+
+#Which type of sensory receptor detects low frequency stimuli?
++Meissner corpuscle
+-root hair plexus
+-free nerve endings
+-Krause end bulbs
+-Pacinian corpuscle
+
+#Which type of sensory receptor detects course touch, pressure and vibrations?
++Pacinian corpuscle
+-Free nerve endings
+-Ruffini corpuscle
+-Krause end bulbs
+-Meissner corpuscle
+
+#Which type of internal organs contains Pacinian corpuscle?
++rectum and urinary bladder
+-heart and kidneys
+-brain and liver
+-stomach and pancreas
+-ovaries and testes
+
+#Which type of sensory receptor detects low frequency vibrations?
++Krause end bulbs
+-Meissner corpuscle
+-Ruffini corpuscle
+-Free nerve endings
+-Pacinian corpuscle
+
+#Which type of sensory receptor detects stretching or twisting in the skin?
++Ruffini corpuscle
+-Meissner corpuscle
+-Krause end bulbs
+-free nerve endings
+-Pacinian corpuscle
+
+#Identify the organs that do not have hair.
++all of them
+-lips
+-glans penis
+-clitoris and labia minora
+-soles and palms
+
+#Identify the structure that provides nourishment to hair.
++dermal papillae
+-hair root
+-hair bulb
+-hair shaft
+-internal and external root sheat
+
+#Identify the part of hair that extends beyond the skin surface.
++hair shaft
+-hair root
+-hair bulb
+-dermal papillae
+-internal and external root sheat
+
+#Which part of hair root cells characterized as a large, vacuolated and moderately keratinized?
++medulla
+-cortex
+-cuticle
+-internal rrot sheat
+-external root sheat
+
+#Which part of hair root cells characterized as a ldensely packed and heavily keratinized?
++cortex
+-medulla
+-cuticle
+-internal rrot sheat
+-external root sheat
+
+#What kind of structure separates hair follicle from the dermis and have a function as basement membrane?
++glassy membrane
+-cortex
+-medulla
+-cuticle
+-external root sheat
+
+#Which phase of hair growth cycle characterized by long period of mitotic activity and growth?
++anagen
+-catagen
+-telogen
+-melogen
+-phylogen
+
+#Which phase of hair growth cycle characterized by brief period arrested growth and regeression of hair bulb?
++catagen
+-anagen
+-telogen
+-melogen
+-phylogen
+
+#Which phase of hair growth cycle characterized by long period of inactivity?
++telogen
+-catagen
+-anagen
+-melogen
+-phylogen
+
+#Which type of epidermal layers are present in nail bed?
++stratum basale and spinosum
+-startum lucidum and corneum
+-stratum granulosum
+-stratum basale and corneum
+-stratum sounosum and granulosum
+
+#Which part of nail is responsible for growth?
++nail matrix
+-nail bed
+-nail plate
+-eponychium
+-hyponychium
+
+#Identify glands that secretion of which depends on sex hormones.
++sebaceous and apocrine gands
+-eccrine glands
+-salivary glands
+-pancreas
+-submucosal glands
+
+#Identify glands that release their secret into the hair follicel.
++sebaceous and apocrine gands
+-eccrine glands
+-salivary glands
+-pancreas
+-submucosal glands
+
+#Identify the gland that release it secret into epidermis.
++eccrine glands
+-sebaceous glands
+-apocrine glands
+-salivary glands
+-submucosal glands
+
+#Identify glands that are most abundant located in the axillary and perineal regions.
++apocrine glands
+-sebaceous glands
+-eccrine glands
+-salivary glands
+-submucosal glands
+
+#Identify the organ related to the conducting portion of the respiratory tract.
++terminal bronchioles
+-respiratory bronchioles
+-alveolar duct
+-alveoli
+-Clara cells and Alveoli type I
+
+#Identify the organ related to the conducting portion of the respiratory tract.
++trachea
+-respiratory bronchioles
+-alveolar duct
+-alveoli
+-Clara cells and Alveoli type I
+
+#Identify the organ related to the respiratory portion of the respiratory tract.
++respiratory bronchioles
+-terminal bronchioles
+-bronchi
+-larynx
+-trachea
+
+#Identify the organ related to the respiratory portion of the respiratory tract.
++alveoli
+-terminal bronchioles
+-bronchi
+-larynx
+-trachea
+
+#Identify location of olfactory epithelium.
++roof of nasal cavity and superior conchae
+-medial conchae
+-inferior conchae
+-posterior conchae
+-lateral conchae
+
+#How many cilia are present on apical surface of ciliated cells?
++300
+-30
+-3000
+-30000
+-300000
+
+#Which cells of pseudostratified epithelium contain sparse, blunt microvilli?
++Brush cells
+-Ciliated cells
+-Goblet cells
+-Basal cells
+-Small granule cells
+
+#Which cells of pseudostratified epithelium act as chemosensory receptors?
++Brush cells
+-Ciliated cells
+-Goblet cells
+-Basal cells
+-Small granule cells
+
+#Which cells of pseudostratified epithelium contain mucin glycoprotein?
++Goblet cells
+-Ciliated cells
+-Brush cells
+-Basal cells
+-Small granule cells
+
+#Which cells of pseudostratified epithelium are part of diffuse neuroendocrine system?
++Small granule cells
+-Ciliated cells
+-Brush cells
+-Basal cells
+-Goblet cells
+
+#Which cells of pseudostratified epithelium give rise to other epithelial cell types?
++Basal cells
+-Small granule cells
+-Ciliated cells
+-Brush cells
+-Goblet cells
+
+#What kind of epithelium lines respiratory system?
++psedostratified columnar epithelium
+-stratified squamous keratinized epithelium
+-stratified squamous nonkeratined epithelium
+-transitional epithelium
+-startified cuboidal epithelium
+
+#What kind of neurons constitute olfactory neurons?
++bipolar neurons
+-multipolar neurons
+-unipolar neurons
+-anaxonic
+-pseodunipolar neurons
+
+#What kind of epithelium lines the olfactory epithelium?
++psedostratified columnar epithelium
+-stratified squamous keratinized epithelium
+-stratified squamous nonkeratined epithelium
+-transitional epithelium
+-startified cuboidal epithelium
+
+#Identify the gland that facilitates the access of new odoriferous substances in olfactory epithelium.
++Bowman glands
+-Salivary glands
+-Kupfer gland
+-Brown glands
+-endocrine glands
+
+#Location of pharyngeal tonsils.
++Nasopharynx
+-opopharynx
+-laryngopharynx
+-larynx
+-trachea
+
+#Which of the following cell types lines the respiratory bronchioles?
++Simple cuboidal epithelium
+-Ciliated columnar cells
+-Pseudostratified columnar epithelium
+-transitional epithelium
+-startified cuboidal epithelium
+
+#Which structure in the respiratory system is primarily responsible for gas exchange?
++Alveoli
+-Trachea
+-Diaphragm
+-Bronchi
+-Bronchioles
+
+#Clara cells, found in the respiratory system, are responsible for:
++Secretion of surfactant and Detoxification of inhaled toxins
+-Producing mucus
+-Ciliary movement
+-Regulation of airway diameter
+-mechanoreceptor
+
+#Terminal bronchioles are characterized by the absence of:
++Cartilage
+-Goblet cells
+-Blood vessels
+-Smooth muscle
+-Cilia
+
+#The alveolar walls are mainly composed of:
++Simple squamous epithelium
+-Pseudostratified columnar epithelium
+-Simple cuboidal epithelium
+-Transitional epithelium
+-Stratified squamous epithelium
+
+#Which type of cell secretes surfactant in alveoli?
++Type II pneumocytes
+-Type I pneumocytes
+-Clara cells
+-Goblet cells
+-Alveolar macrophages
+
+#The primary function of alveolar macrophages is to:
++Phagocytose foreign particles and debris
+-Secrete surfactant
+-Facilitate gas exchange
+-Produce mucus
+-Stimulate ciliary movement
+
+#Identify the layers of air-blood barrier.
++Pneumocytes type I, basal lamina, endothelium of capillaries
+-Pnumocytes type II, basement membrane, fenestrated capillaries
+-Alveolar macrophages, basement menbrane, sinusoidal capillaries
+-Clara cells, basal lamina, endothelium of capillaries
+-Brush cells, basement membrane, lymphatic vessels
+
+#The air-blood barrier consists of all the following layers EXCEPT:
++dust cells
+-Pneumocytes type I
+-basal lamina
+-endothelium of capillaries
+-alveolocytes type I
+
+#The main function of the surfactant produced by type II pneumocytes is to:
++Reduce surface tension
+-Inhibit gas exchange
+-Promote alveolar collapse
+-Increase surface tension
+-Enhance lung compliance
+
+#Which of the following statements about the conducting zone of the respiratory system is TRUE?
++It contains cartilage in its walls
+-It includes respiratory bronchioles
+-It is primarily involved in gas exchange
+-It terminates in alveolar sacs
+-It is lined with simple squamous epithelium
+
+#Which of the following structures provides support to the trachea and prevents collapse?
++Cartilage rings
+-Elastic fibers
+-Smooth muscle
+-Submucosal glands
+-Basement membrane
+
+#What type of cartilage forms the C-shaped rings in the trachea?
++Hyaline cartilage
+-Elastic cartilage
+-Fibrocartilage
+-Fibrous cartilage
+-Cartilaginous matrix
+
+#The trachea is lined with a ciliated pseudostratified columnar epithelium. What is the function of cilia in this epithelium?
++Protection against pathogens
+-Secretion of mucus
+-Absorption of nutrients
+-Facilitation of gas exchange
+-Generation of airflow
+
+#Identify paranasal sinuses.
++frontal,maxillary,ethmoid, sphenoid
+-mandibular, maxillar, frontal, occipital
+-temporal, zygomatic, maxillar, sphenoid
+-zygomatic,vomer, conchae,occipital
+-occipital, maxillar, frontal, calcaneus
+
+#What kind of epithelium lines vocal cords?
++stratified squamous nonkeratinized epithelium
+-stratified squamous keratinized epithelium
+-Pseudostratified columnar epithelium
+-transitional epithelium
+-simple squamous epithelium
+
+#What kind of space becomes wide and narrow during phonation?
++rima glottidis
+-true folds
+-false folds
+-ventricles
+-vestibular folds
+
+#What kind of muscle bridges cartilage rings of trachea?
++trachealis muscle
+-vocalis muscle
+-diaphram
+-external intercostal muscle
+-internal intercostal muscle
+
+#When trachealis muscle relaxes?
++during swallowing
+-during breathing
+-during speaking
+-during coughing
+-during singing
+
+#When trachealis muscle strongly contracts?
++during coughing
+-during swallowing
+-during breathing
+-during speaking
+-during singing
+
+#The smooth muscle present in the walls of bronchioles primarily serves which function?
++Bronchoconstriction and bronchodilation
+-Filtration
+-Gas exchange
+-Mucus secretion
+-Protection against pathogens
+
+#In bronchi, the ciliated pseudostratified columnar epithelium functions to:
++Propel mucus and foreign particles upward
+-Produce surfactant
+-Regulate airflow
+-Secrete hormones
+-Absorb oxygen
+
+#Which bronchial structure supplies a pulmonary lobes?
++Secondary bronchi
+-Primary bronchi
+-Tertiary bronchi
+-Segmental bronchi
+-Bronchiole
+
+#Bronchi are part of the:
++Conducting zone of the respiratory system
+-Respiratory zone of the respiratory system
+-Pulmonary circulation
+-Systemic circulation
+-Lymphatic system
+
+#Tertiary bronchi are also known as:
++Segmental bronchi
+-Respiratory bronchi
+-Terminal bronchioles
+-Secondary bronchi
+-Primary bronchi
+
+#Alveolar macrophages are derived from which precursor cells?
++Monocytes
+-Lymphocytes
+-Neutrophils
+-Eosinophils
+-Basophils
+
+#Alveolar macrophages are also known as:
++Dust cells
+-Type I pneumocytes
+-Clara cells
+-Basal cells
+-Ciliated cells
+
+#What kind of epithelium lines pleura?
++mesothelium
+-endothelium
+-neuroepithelium
+-respiratory epithelium
+-olfactory epithelium
+
+#Terminal bronchioles lead directly into which anatomical structure?
++Respiratory bronchioles
+-Alveolar ducts
+-Trachea
+-Main bronchi
+-Alveoli
+
+#What kind of epithelium lines the oral cavity?
++Stratified squamous nonkeratinized epithelium
+-Stratified squamous keratinized epithelium
+-pseudostratified columnar epithelium
+-transitional epithelium
+-simple columnar epithelim
+
+#Which layer of digestive tract contains lamina propria?
++Mucosal layer
+-Submucosal layer
+-Muscular layer
+-Adventitia
+-Serosa
+
+#What kind of tissue constitutes lamina propria of the digestive tract?
++loose connective tissue
+-dense regular connective tissue
+-dense irregular connective tisse
+-adipose tissue
+-mucoid tissue
+
+#What kind of tissue constitutes the submucosal layer of the digestive tract?
++dense irregular connective tisse
+-dense regular connective tissue
+-loose connective tissue
+-adipose tissue
+-mucoid tissue
+
+#What type of nerve plexus locates in submucosal layer?
++Meissner plexus
+-Deep plexus
+-Superficial plexus
+-Auerbach plexus
+-Subpapillary plexus
+
+#What kind of epithelium covers serosa?
++mesothelium
+-endothelium
+-neurothelium
+-simple cuboidal
+-simple columnar epithelim
+
+#Identify the organs that belong to masticatory mucosa.
++gingiva and hard palate
+-soft palate and mucous surface of the lips
+-cheeks and floor of the tongue
+-cheeks and soft palate
+-hard and soft palate
+
+#What kind of epithelium lines masticatory mucosa?
++Stratified squamous keratinized epithelium
+-Stratified squamous nonkeratinized epithelium
+-pseudostratified columnar epithelium
+-transitional epithelium
+-simple columnar epithelim
+
+#What kind of epithelium lines lining mucosa of oral cavity?
++Stratified squamous nonkeratinized epithelium
+-Stratified squamous keratinized epithelium
+-pseudostratified columnar epithelium
+-transitional epithelium
+-simple columnar epithelim
+
+#Which region of the lips is rich in sensory innervation and capillaries, which impart a pink color to this region?
++Vermillion zone
+-cutaneous region
+-internal mucosal surface
+-cheeks and soft palate
+-vestibule of oral cavity
+
+#What kind of structures are present on the posterior one-thirds of the tongue?
++lingual tonsils
+-papillae
+-circumvallate papillae
+-palatine tonsils
+-pharyngeal tonsils
+
+#What kind of structures are present on the anterior two-thirds of the tongue?
++papillae
+-lingual tonsils
+-auditory tonsils
+-palatine tonsils
+-pharyngeal tonsils
+
+#How formed lingual papillae?
++elevetion of lamina propria into epithelium
+-deepening of epithelium into lamina propria
+-mucosa+submucosa
+-muscular layer+serosa
+-elevation of submucosa into mucosa
+
+#Identify lingual papillae that provide a rough surface that facilitates movement of food during chewing.
++filiform papillae
+-circumvallate papillae
+-foliate papillae
+-fungiform papillae
+-non of them
+
+#Identify the lingual papillae that are most abundant on the dorsal surface of the tongue.
++filiform papillae
+-circumvallate papillae
+-foliate papillae
+-fungiform papillae
+-non of them
+
+#Identify the lingual papillae that have a mushroom shape appereance.
++fungiform papillae
+-filiform papillae
+-circumvallate papillae
+-foliate papillae
+-non of them
+
+#Identify the lingual papillae that do not have taste buds.
++filiform papillae
+-circumvallate papillae
+-foliate papillae
+-fungiform papillae
+-non of them
+
+#Identify the lingual papillae that form parallel ridges on each side of the tongue, anterior to the sulcus terminalis.
++foliate papillae
+-filiform papillae
+-circumvallate papillae
+-fungiform papillae
+-non of them
+
+#Identify the lingual papillae that contain the most abundant taste buds.
++circumvallate papillae
+-foliate papillae
+-filiform papillae
+-fungiform papillae
+-non of them
+
+#Identify the gland that continuously flushes the cleft, renewing the fluid in contact with the taste buds.
++von Ebner glands
+-Bowman glands
+-lacrimal glands
+-ceruminous glands
+-Meibomian glands
+
+#What kind of substance covers the crown of the teeth?
++enamel
+-dentin
+-cementum
+-bone
+-periodontum
+
+#What kind of substance covers the pulp cavity of the teeth?
++dentin
+-enamel
+-cementum
+-bone
+-periodontum
+
+#What kind of substance covers the root of the teeth?
++cementum
+-dentin
+-enamel
+-bone
+-periodontum
+
+#Which part of the teeth is highly vascular and well-innervated and consists largely of loose, mesenchymal connective tissue with much ground substance, thin collagen fibers, fibroblasts, and mesenchymal stem cells?
++pulp cavity
+-crown
+-neck
+-root
+-periodontum
+
+#Which type of cell produces dentin?
++odontoblast
+-cementocytes
+-ameloblasts
+-Paneth cells
+-chief cells
+
+#Which type of cell produces enamel?
++ameloblasts
+-odontoblast
+-cementocytes
+-Paneth cells
+-chief cells
+
+#Which type of cell produces cementum?
++cementocytes
+-ameloblasts
+-odontoblast
+-Paneth cells
+-chief cells
+
+#Which type of cell produces most hardest substance in the body and dies during the tooth eruption?
++ameloblasts
+-odontoblast
+-cementocytes
+-Paneth cells
+-chief cells
+
+#Identify the cell of teeth that is derived from neural crest cell.
++odontoblast
+-cementocytes
+-ameloblasts
+-Paneth cells
+-chief cells
+
+#Identify parts of periodontum.
++cementum, periodontal ligament, alveolar bone, gingiva
+-crown, neck, root, pulp cavity
+-pulp cavity, periodontal ligaments, dentin
+-cementum, enamel, dentin, pulp cavity
+-2 incisors,1canine, 2 premolars, 3 molars
+
+#What kind of tissue constitutes periodontal ligaments?
++bundled collagen fibers
+-bundled elastic fibers
+-bundled reticular fibers
+-bundled nerve fibers
+-non of them
+
+#What kind of structure connects the cementum of the root to the alveolar bone of the jaw?
++periodontal ligaments
+-gingiva
+-pulp cavity
+-dentin
+-enamel
+
+#What kind of epithelium lines the esophagus?
++Stratified squamous nonkeratinized epithelium
+-Stratified squamous keratinized epithelium
+-pseudostratified columnar epithelium
+-transitional epithelium
+-mesothelium
+
+#In which part of the esophagus would you expect to find predominantly striated muscle fibers in the muscularis externa?
++Upper one-third
+-Middle one-third
+-Lower one-third
+-Throughout the entire length
+-Only in the lower esophageal sphincter region
+
+#What is the function of the stratified squamous epithelium in the esophagus?
++Protection against mechanical and chemical damage
+-Absorption of nutrients
+-Secretion of enzymes
+-Regulation of peristalsis
+-Synthesis of mucus
+
+#What is the main function of the mucous secreted by the cardiac glands?
++Neutralization of stomach acid
+-Absorption of nutrients
+-Regulation of peristalsis
+-Digestion of proteins
+-Lubrication of food bolus
+
+#Which glands are found in the submucosa of the esophagus and secrete mucous to aid in lubrication?
++Mucous glands
+-Serous glands
+-Salivary glands
+-Eccrine glands
+-Apocrine glands
+
+#What is the function of the papillae found on the dorsal surface of the tongue?
++Gustatory sensation
+-Secretion of saliva
+-Mechanical digestion
+-Absorption of nutrients
+-Protection against pathogens
+
+#What type of specialized epithelial cells are found in the taste buds of the oral cavity?
++Gustatory cells
+-Goblet cells
+-Basal cells
+-Keratinocytes
+-Melanocytes
+
+#What is the primary function of the gingiva in the oral cavity?
++Protection of tooth roots
+-Digestion of carbohydrates
+-Taste sensation
+-Speech production
+-Production of saliva
+
+#What kind of epithelium lines stomach?
++simple columnar
+-simple cuboidal
+-simple squamous
+-stratified squamous nonkeratinized epithelium
+-stratified squamous keratinized epithelium
+
+#How are formed gastric glands?
++invagination of the epithelium into the lamina propria
+-elevation of lamina propria into epithelium
+-invagination of mucosa into submucosa
+-elevation of submucosa into mucosa
+-all of them
+
+#Identify the location of stem cells for the epithelium lining the glands, pits, and stomach lumen.
++isthmus
+-gastric pits
+-base of gastric gland
+-body of gastric gland
+-head of gastric gland
+
+#Which type of stomach layer takes part in the formation rugae?
++elevation of submucosa into mucosa
+-invagination of the epithelium into the lamina propria
+-elevation of lamina propria into epithelium
+-invagination of mucosa into submucosa
+-all of them
+
+#Which type of cell produces hydrochloric acid?
++Parietal cells
+-mucous neck cells
+-Chief cells
+-G cells
+-surface mucous cells
+
+#Which type of cell produces an intrinsic factor essential for the absorption of vitamin B12?
++Parietal cells
+-mucous neck cells
+-Chief cells
+-G cells
+-surface mucous cells
+
+#Which type of cell produces pepsinogen?
++Chief cells
+-Parietal cells
+-mucous neck cells
+-G cells
+-surface mucous cells
+
+#What kind of factor coverts pepsinogen into pepsin?
++acid environment
+-alkaline environment
+-enzyme containing environment
+-sodium containing environment
+-potassium containing environment
+
+#Which type of cell produces gastric lipase?
++Chief cells
+-Parietal cells
+-mucous neck cells
+-G cells
+-surface mucous cells
+
+#Identify the muscular layer of the stomach.
++inner-oblique, middle-circular, outer-longitudinal
+-inner-circular, outer longitudinal
+-inner-longitudinal, middle-circular, outer-oblique
+-all layer oblique
+-all layer longitudinal
+
+#Which of the following substances, produced by enteroendocrine cells, stimulates parietal cells to secrete hydrochloric acid?
++Gastrin
+-Somatostatin
+-Motilin
+-Cholecystokinin
+-Neurotensin
+
+#Which of the following substances, produced by enteroendocrine cells, inhibits parietal cells to secrete hydrochloric acid?
++Cholecystokinin
+-Gastrin
+-Serotonin
+-substance P
+-Motilin
+
+#Which type of cell produces bicarbonate-rich mucus in stomach?
++surface mucous cells
+-Parietal cells
+-mucous neck cells
+-Chief cells
+-G cells
+
+#Which layer of the stomach wall is responsible for the production of gastric juice, containing hydrochloric acid and intrinsic factor?
++Mucosa
+-Submucosa
+-Muscularis externa
+-Serosa
+-Adventitia
+
+#Which of the following cells are responsible for the production of the hormone gastrin?
++Enteroendocrine cells
+-Parietal cells
+-Chief cells
+-Mucous neck cells
+-Goblet cells
+
+#What kind of epithelium lines small intestine?
++simple columnar
+-simple cuboidal
+-simple squamous
+-stratified squamous nonkeratinized epithelium
+-stratified squamous keratinized epithelium
+
+#Which of the following cell types are responsible for absorbing nutrients in the small intestine?
++Enterocytes
+-Goblet cells
+-Parietal cells
+-Chief cells
+-Paneth cells
+
+#Which of the following structures increases the surface area of the small intestine, facilitating nutrient absorption?
++Villi
+-Rugae
+-Gastric pits
+-Crypts of Lieberkuhn
+-Peyer's patches
+
+#Which specialized cells, located within the intestinal crypts, produce antimicrobial peptides and lysozyme?
++Paneth cells
+-Goblet cells
+-Enterocytes
+-Enteroendocrine cells
+-M cells
+
+#Which hormone, released by enteroendocrine cells in response to the presence of fats and proteins, stimulates the secretion of bile and pancreatic enzymes?
++Cholecystokinin
+-Gastrin
+-Secretin
+-Ghrelin
+-Somatostatin
+
+#Which cell type in the small intestine is responsible for secreting mucus to protect the epithelium and lubricate the passage of food?
++Goblet cells
+-Paneth cells
+-Enterocytes
+-Enteroendocrine cells
+-M cells
+
+#Which segment of the small intestine is characterized by the presence of abundant lymphoid tissue, playing a role in immune defense?
++Ileum
+-Duodenum
+-Jejunum
+-Cecum
+-Colon
+
+#Which structure in the small intestine is responsible for transporting lipids and lipid-soluble vitamins from the intestinal lumen to the lymphatic system?
++Lacteals
+-Peyer's patches
+-Villi
+-Brunner's glands
+-Crypts of Lieberkuhn
+
+#Which specialized cells, found in the epithelium of the small intestine, are responsible for sampling luminal contents and presenting antigens to immune cells?
++M cells
+-Goblet cells
+-Paneth cells
+-Enterocytes
+-Enteroendocrine cells
+
+#Which layer of the small intestine contains specialized glands that secrete alkaline mucus, protecting the mucosa from acidic chyme?
++Submucosa
+-Mucosa
+-Muscularis externa
+-Serosa
+-Adventitia
+
+#Which of the following is a direct effect of hydrochloric acid (HCl) on ingested food?
++Killing harmful bacteria
+-Increasing water absorption
+-Stimulating insulin release
+-Activating amylase for carbohydrate digestion
+-Breaking down fats into fatty acids
+
+#Where are the Crypts of Lieberkuhn primarily located?
++between the villi
+-gastric pits
+-gastric glands
+-Peyer's patches
+-Brunner's glands
+
+#How many microvilli are present on the apical surface of enterocytes?
++3000
+-300
+-30
+-3
+-30000
+
+#Identify formation of vili.
++lamina propria elevates into epithelium
+-epithelium invaginates into lamina propria
+-lamina muscularis invaginates into submucosa
+-submucosa invaginates into muscularis externa
+-all of them
+
+#What type of epithelium lines the mucosa of the large intestine?
++simple columnar
+-simple cuboidal
+-simple squamous
+-stratified squamous nonkeratinized epithelium
+-stratified squamous keratinized epithelium
+
+#Which of the following structures are characteristic features of the large intestine mucosa?
++intestinal glands
+-Villi
+-Brunner's glands
+-Lacteals
+-Peyer's patches
+
+#What is the primary function of the large intestine mucosa?
++Reabsorption of water and electrolytes
+-Production of bile
+-Regulation of gastric motility
+-Secretion of digestive enzymes
+-Absorption of nutrients
+
+#What specialized cells are found in the large intestine mucosa and are responsible for the production of mucus, lubricating the passage of feces?
++Goblet cells
+-M cells
+-Enteroendocrine cells
+-colonocytes
+-Paneth cells
+
+#Which feature distinguishes the muscular layer of the large intestine from that of the small intestine?
++Presence of longitudinal muscle bands (taeniae coli)
+-Absence of smooth muscle fibers
+-Thicker circular muscle layer
+-containing inner oblique layer
+-containing 3 circular layer
+
+#Which muscular layer of the large intestine forms taeniae coli?
++outer longitudinal layer
+-inner-circularlayer
+-middle oblique layer
+-outer circular layer
+-non of them
+
+#What are haustra in the large intestine?
++Irregular pouches formed by the taeniae coli
+-Finger-like projections of the mucosa
+-Spherical lymphoid nodules
+-Longitudinal muscle bands
+-Crypts of Lieberkuhn
+
+#Which layer of the large intestine contributes to the formation of haustra?
++Muscularis externa
+-Adventitia
+-Serosa
+-Submucosa
+-Mucosa
+
+#What is the function of the mucus produced by goblet cells in the large intestine?
++Lubricating the passage of feces
+-Digesting carbohydrates
+-Neutralizing stomach acid
+-Activating proteases
+-Facilitating nutrient absorption
+
+#Which organs contains most abundant goblet cells?
++large intestine
+-small intestine
+-stomach
+-esophagus
+-oral cavity
+
+#What is the primary substance absorbed by colonocytes in the large intestine?
++Water
+-Vitamins
+-Carbohydrates
+-Proteins
+-Lipids
+
+#Which cell type is responsible for producing bile in the liver?
++Hepatocytes
+-Cholangiocytes
+-Endothelial cells
+-Stellate cells
+-Kupffer cells
+
+#Where is bile stored before its release into the duodenum?
++Gallbladder
+-Hepatic ducts
+-Bile canaliculi
+-Portal triads
+-Hepatic sinusoids
+
+#What is the primary function of Kupffer cells in the liver?
++Phagocytosis of pathogens and debris
+-lipid formation
+-Hormone secretion
+-Storage of nutrients
+-Bile synthesis
+
+#What is the functional unit of the liver?
++Hepatic lobule
+-Hepatic triad
+-Bile canaliculus
+-Hepatic acinus
+-Hepatic sinusoid
+
+#Which specialized cell type in the liver stores vitamin A and acts as a site for lipid storage?
++Ito cells
+-Cholangiocytes
+-Hepatocytes
+-Kupffer cells
+-Endothelial cells
+
+#What is the primary function of bile produced in the liver?
++Emulsification of fats
+-Regulation of blood glucose
+-Transport of oxygen
+-Neutralization of stomach acid
+-Activation of digestive enzymes
+
+#What kind of structure is located in the center of the hepatic lobule?
++central vein
+-bile canaliculi
+-sinusoids
+-portal triad
+-gallbladder
+
+#What is the primary role of the hepatic portal vein in liver function?
++Supplying nutrients absorbed from the intestines
+-Storing excess bile
+-Regulating blood pressure within the liver
+-Regulating bile production
+-Transporting oxygenated blood to the liver
+
+#Which cell type in the liver is responsible for the breakdown of old or damaged red blood cells?
++Kupffer cells
+-Endothelial cells
+-Cholangiocytes
+-Stellate cells
+-Hepatocytes
+
+#What is the primary function of the hepatic artery in the liver?
++Supplying oxygen-rich blood to the liver
+-Transporting nutrients absorbed from the intestines
+-Removing bile from the liver
+-Regulating bile production
+-Storing excess glucose
+
+#Which component of the liver lobule is involved in the exchange of nutrients, gases, and waste products between the blood and hepatocytes?
++Sinusoidal space
+-Hepatic vein
+-Bile canaliculi
+-Central vein
+-Portal triad
+
+#Identify components of portal tried.
++branch of portal vein,branch of hepatic artery, bile ductule
+-central vein, hepatic artery, bile duct
+-sinusoids, hepatic vein, hepatic artery
+-hepatic artery, central vein, bile canaliculi
+-bile canaliculi, central vein, sinusoids
+
+#What kind of blood is present in sinusoids?
++mixed
+-oxygenated
+-deoxygenated
+-poor with nutrients
+-rich with nutrients
+
+#Identify an organ responsible for gluconeogenesis.
++liver
+-brain
+-small and large intestine
+-heart
+-lungs
+
+#Which type of fiber forms stroma of liver?
++reticular fibers
+-collagen fibers
+-elastic fibers
+-procollagen fibers
+-keratin fibers
+
+#Identify the cell of the liver that is derived from monocyte.
++Kupffer cells
+-Ito cell
+-Langerhans cell
+-Oval cell
+-hepatocytes
+
+#Which type of cell lines bile tree?
++cholangiocytes
+-hepatocytes
+-Kupffer cells
+-Ito cell
+-Langerhans cell
+
+#Which type of liver product gives feces and urine their characteristic colors?
++bilirubin
+-bile salt
+-bile acid
+-albumin
+-prothrombin
+
+#Identify the cells of the liver that produce progenitor cells for both hepatocytes and cholangiocytes.
++oval cells
+-Ito cells
+-Cholangiocytes
+-Hepatocytes
+-Kupffer cells
+
+#What is the main function of the space of Disse in the liver lobule?
++Exchange of substances between hepatocytes and sinusoidal blood
+-Synthesis of bile
+-Storage of glycogen
+-Detoxification of ammonia
+-Storage of vitamin B
+
+#Which of the following cell types are responsible for the secretion of insulin and glucagon in the pancreas?
++Islet cells (endocrine cells)
+-Centroacinar cells
+-Langerhans cells
+-Acinar cells
+-Ductal cells
+
+#What is the primary function of the acinar cells in the pancreas?
++Synthesis of digestive enzymes
+-Synthesis of insulin
+-Regulation of bicarbonate secretion
+-Phagocytosis of pathogens
+-Storage of bile
+
+#What is the main function of the centroacinar cells in the pancreas?
++Regulation of bicarbonate secretion
+-Synthesis of insulin
+-Synthesis of digestive enzymes
+-Phagocytosis of pathogens
+-Storage of bile
+
+#What is the primary function of the ductal cells in the pancreas?
++Regulation of bicarbonate secretion
+-Storage of bile
+-Phagocytosis of pathogens
+-Synthesis of insulin
+-Synthesis of digestive enzymes
+
+#The cells of which pancreatic structure are responsible for producing and secreting bicarbonate-rich fluid to inhibit the activation of enzymes in pancreatic compartments?
++Pancreatic ducts
+-Islets of Langerhans
+-Acinar cells
+-capsule
+-Kupffer cells
+
+#Which pancreatic cells secrete glucagon, a hormone that increases blood glucose levels?
++Alpha cells
+-Beta cells
+-Delta cells
+-F cells
+-PP cells
+
+#Which of the following pancreatic cells secrete insulin, a hormone involved in glucose metabolism?
++Beta cells
+-Alpha cells
+-Delta cells
+-F cells
+-PP cells
+
+#Which type of substance stimulates enzyme secretion by the acinar cells?
++cholecystokinin
+-histamin
+-heparin
+-motilin
+-somatostatin
+
+#Which type of substance stimulates water and HCO3-secretion by the duct cells?
++secretin
+-cholecystokinin
+-histamin
+-heparin
+-motilin
+
+#What kind of epithelium lines intercalated ducts of the pancreas?
++simple cuboidal epithelium
+-simple columnar epithelium
+-transitional epithelium
+-pseudostratified epithelium
+-stratified squamous epithelium
+
+#Which type of glandular secretion is characteristic of the salivary glands?
++Merocrine
+-Apocrine
+-Holocrine
+-Endocrine
+-Paracrine
+
+#Which of the following substances is not typically found in saliva produced by the salivary glands?
++Hydrochloric acid
+-Immunoglobulins
+-Amylase
+-Mucin
+-Lysozyme
+
+#What is the function of myoepithelial cells in the salivary glands?
++Contraction to expel saliva into ducts
+-Synthesis of mucin
+-Production of saliva
+-Regulation of pH in saliva
+-Secretion of digestive enzymes
+
+#Which of the following salivary glands is composed of exclusively serous acini?
++Parotid gland
+-Submandibular gland
+-Sublingual gland
+-Von Ebner's glands
+-Minor salivary glands
+
+#Which type of salivary gland has a mixed acinar structure containing both serous and mucous acini?
++Submandibular gland
+-Parotid gland
+-non of them
+-Von Ebner's glands
+-Minor salivary glands
+
+#Which type of salivary gland has a mixed acinar structure containing both serous and mucous acini?
++Sublingual gland
+-Parotid gland
+-non of them
+-Von Ebner's glands
+-Minor salivary glands
+
+#Which of the following mixed salivary glands is predominantly composed of serous acini?
++Submandibular gland
+-Sublingual gland
+-Parotid gland
+-Von Ebner's glands
+-Minor salivary glands
+
+#Which of the following mixed salivary glands is predominantly composed of mucous acini?
++Sublingual gland
+-Submandibular gland
+-Parotid gland
+-Von Ebner's glands
+-Minor salivary glands
+
+#Which cell type found in the salivary glands contracts to facilitate the expulsion of saliva from the acini into the ducts?
++Myoepithelial cells
+-Serous cells
+-Striated duct cells
+-Intercalated duct cells
+-Acinar cells
+
+#What is the primary function of the striated ducts in the salivary glands?
++Absorption of water and ions from saliva
+-Secretion of saliva
+-Contraction to expel saliva into ducts
+-Synthesis of mucin
+-produce HCL
+
+#Which structure of the nephron is responsible for the filtration of blood?
++Glomerulus
+-Loop of Henle
+-Collecting duct
+-Bowman's capsule
+-Proximal convoluted tubule
+
+#Which hormone regulates the reabsorption of water in the distal convoluted tubules?
++Aldosterone
+-Cortisol
+-Thyroxine
+-Growth hormone
+-Insulin
+
+#Which type of epithelial tissue lines the urinary bladder?
++Transitional epithelium
+-Pseudostratified columnar epithelium
+-Simple columnar epithelium
+-Stratified squamous epithelium
+-Simple squamous epithelium
+
+#Which hormone stimulates the reabsorption of water in collecting ducts ?
++Antidiuretic hormone (ADH)
+-Adrenaline
+-Parathyroid hormone
+-Estrogen
+-Thyroid hormone
+
+#What is the name of the capillary network that surrounds the renal tubules and participates in reabsorption and secretion?
++Peritubular capillaries
+-Glomerular capillaries
+-Afferent arterioles
+-Efferent arterioles
+-sinusoidal capillaries
+
+#What type of epithelium lines the majority of the nephron tubules, allowing for efficient absorption and secretion?
++Simple cuboidal epithelium
+-Simple squamous epithelium
+-Stratified squamous epithelium
+-Simple columnar epithelium
+-Transitional epithelium
+
+#Which hormone stimulates the production of red blood cells in response to low oxygen levels?
++Erythropoietin
+-Insulin
+-Aldosterone
+-Parathyroid hormone
+-Calcitonin
+
+#Which part of the nephron is responsible to producing erythropoietin?
++PCT
+-DCT
+-loop of Henle
+-collecting duct
+-connecting tubules
+
+#Which of the following structures serves as the initial site of filtration in the kidney?
++Glomerulus
+-Loop of Henle
+-Distal convoluted tubule
+-Proximal convoluted tubule
+-Collecting duct
+
+#Identify layers of filtration barrier.
++endothelium of capillaries, GBM, slit diaphragms
+-pneumocyte type I, basal lamina, endothelium of capillaries
+-endothelium of capillaries, basal lamina, perivascular feet of astrocytes
+-endothelium of capillaries, basement membrane, interstitial connective tissue, myoid cells, basement membrane, Sertoli cells
+-PCT, DCT, loop of Henle
+
+#Identify the location of the renal glomerulus.
++cortex
+-calyces
+-pelvis
+-medulla
+-Papillae
+
+#Identify the main function of the glomerulus.
++filtration of blood
+-regulation of blood pressure
+-reduction of tubular fluids
+-passive reabsorption of water
+-reabsorption of amino acids and glucose
+
+#What kind of capillaries line the lumen of glomeruli.
++fenestrated capillaries
+-sinusoidal capillaries
+-continuous capillaries
+-discontinuous capillaries
+-Mesangial cells
+
+#Identify location of macula densa cells.
++distal convoluted tubules
+-proximal convoluted tubules
+-loop of Henle
+-collecting ducts
+-afferent artery
+
+#What kind of biological substance is produced by juxtaglomerular cells?
++renin
+-aldosterone
+-erythropoietin
+-ADH
+-estrogen
+
+#Identify location of podocytes.
++visceral layer of Bowman's capsule
+-parietal layer of Bowman's capsule
+-loop of Henle
+-distal convoluted tubules
+-Proximal convoluted tubule
+
+#The nephron consists of the following except:
++collecting ducts
+-PCT
+-DCT
+-loop of Henle
+-renal corpuscle
+
+#Identify cells producing erythropoietin?
++Interstitial cells of PCT
+-podocytes
+-renal mesangial cells
+-renal glomerula
+-Macula densa
+
+#The arcuate arteries are branches of:
++interlobar arteries
+-renal artery
+-afferent arteries
+-Efferent arterioles
+-segmental arteries
+
+#Which of the following is NOT a function of the kidney?
++Aldosterone production
+-Renin production
+-Erythropoietin production
+-Vitamin D modification
+-Acid base balance
+
+#What is the capillary tuft of the nephron?
++Glomerulus
+-Bowman's capsule
+-Renal corpuscle
+-Loop of Henle
+-Distal convoluted tubule
+
+#What vessel supplies blood to the glomerulus?
++Afferent arteriole
+-Efferent arteriole
+-Capillary tuft
+-Peritubular capillaries
+-Vasa recta
+
+#Where is renin secreted from?
++Juxtaglomerular cells
+-Macula densa
+-Parietal layer of Bowman's capsule
+-Visceral layer of Bowman's capsule
+-Pedicels
+
+#Identify the hormone that converts angiotensinogen into angiotensin 1.
++renin
+-ACE
+-ADH
+-Aldosterone
+-erythropoietin
+
+#Identify the cells that are responsible for phagocytosis of antibody-antigen complexes.
++mesangial cells
+-podocytes
+-juxtaglomerular cells
+-macula densa
+-umbrella cells
+
+#Which part of the nephron is responsible for the hydroxylation of vitamin D?
++PCT
+-DCT
+-loop of Henle
+-renal glomerula
+-Collecting duct
+
+#Which part of nephron is lined by simple squamous epithelium?
++thin descending limb of loop of henle
+-PCT
+-DCT
+-thick ascending limb of loop of Henle
+-Collecting duct
+
+#Which structure is associated with vasa recta?
++Loop of Henle
+-Glomerulus
+-Proximal convoluted tubule
+-Collecting duct
+-Distal convoluted tubule
+
+#Identify location of nephrin.
++Between processes of podocytes
+-Close to the nucleus of podocytes
+-PCT
+-DCT
+-juxtaglomerular apparatus
+
+#Which part of nephron is part of the juxtaglomerular apparatus?
++Distal convoluted tubule
+-Proximal convoluted tubule
+-Connecting duct
+-Collecting duct
+-loop of Henle
+
+#Which vessel is part of the juxtaglomerular apparatus?
++Vas afferens
+-Vas efferens
+-Vas rectum
+-Arteria arcuata
+-peritubular capillaries
+
+#What is main function of the intercalated cells in collecting ducts?
++Acid-base balance
+-Regulation of secretion of potassium
+-Regulation of secretion of natrium
+-Regulation of secretion of water
+-regulate blood pressure
+
+#Which type of intercalated cells of collecting ducts secrete H+?
++A
+-B
+-D
+-C
+-E
+
+#Which type of intercalated cells of collecting ducts secrete HCO3-?
++B
+-A
+-D
+-C
+-E
+
+#Identify the cells that protect the underlying cells against the potentially cytotoxic effects of hypertonic urine.
++Umbrella cells
+-Mesangial cells
+-juxtaglomerular cells
+-macula densa
+-Bowman's capsule
+
+#What kind of epithelium lines ureters?
++urothelium
+-endothelium
+-mesothelium
+-neurothelium
+-olfactory epithelium
+
+#Which cell type comprises the visceral layer of Bowman's capsule?
++Podocytes
+-endothelial cells
+-juxtaglomerular cells
+-mesangial cells
+-umbrella cells
+
+#Which of the following conditions would lead to an increase in renin secretion?
++Low blood pressure
+-High blood pressure
+-High sodium ion concentration in the filtrate
+-High glomerular filtration rate
+-High level of angiotensin II
+
+#Which component of the nephron is responsible for the production of concentrated urine by reabsorbing water under the influence of antidiuretic hormone (ADH)?
++Collecting duct
+-Glomerulus
+-Loop of Henle
+-Distal convoluted tubule
+-Proximal convoluted tubule
+
+#Which of the following substances is NOT normally found in urine under normal physiological conditions?
++Glucose
+-Creatinine
+-Urea
+-Sodium ions
+-Potassium ions
+
+#Which of the following cells are responsible for producing testosterone in the testes?
++Leydig cells
+-Myoid cells
+-Sertoli cells
+-Spermatozoa
+-spermatogonia
+
+#What is the main function of Sertoli cells in the seminiferous tubules?
++all answers are correct
+-Form the blood-testis barrier
+-Provide nutrients to sperm cells
+-Phagocytosis of debris sperm cells
+-provide physical support
+
+#Which structure in the testes provides contractility during spermatogenesis?
++Myoid cells
+-Leydig cells
+-Spermatozoa
+-Sertoli cells
+-Langerhans cells
+
+#Which of the following describes the function of the epididymis?
++Sperm storage and maturation
+-Hormone production
+-Form the blood-testis barrier
+-all answers are correct
+-Phagocytosis of defective sperm cells
+
+#Identify the organ responsible for spermatogenesis.
++Testes
+-epididymis
+-Vas deference
+-penis
+-prostate gland
+
+#Which part of testes is responsible for spermatogenesis?
++seminiferous tubules
+-rete testis
+-short straight tubules
+-effferent ductules
+-epididymis
+
+#Which cells in the seminiferous tubules provide physical and nutritional support to developing germ cells?
++Sertoli cells
+-Myoid cells
+-Leydig cells
+-Interstitial cells
+-Stave cells
+
+#What is the function of the blood-testis barrier?
++Prevents autoimmune reactions against developing sperm cells
+-Preventing the entry of testosterone into the seminiferous tubules
+-Facilitating the movement of sperm cells into the epididymis
+-Allowing nutrients to diffuse into the interstitial fluid
+-Providing structural support to the seminiferous tubules
+
+#Which of the following structures connects the testes to the epididymis?
++efferent ductules
+-Rete testis
+-Vas deferens
+-seminiferous tubules
+-short straight tubules
+
+#Which of the following is not a component of the spermatic cord?
++Epididymis
+-Lymphatic vessels
+-Pampiniform plexus
+-Testicular artery
+-Vas deferens
+
+#Which cell type in the testes is responsible for the phagocytosis of residual bodies and excess cytoplasm during spermiogenesis?
++Sertoli cells
+-Leydig cells
+-Myoid cells
+-Interstitial cells
+-Germ cells
+
+#Which of the following structures is responsible for the cooling of arterial blood before it reaches the testes?
++Pampiniform plexus
+-Rete testis
+-Leydig cells
+-Epididymis
+-Dartos muscle
+
+#What is the primary function of the myoid cells in the testes?
++Contraction of seminiferous tubules
+-testosterone production
+-Immune response
+-Sperm maturation
+-Phagocytosis of defective sperm cells
+
+#Which of the following cells produce inhibin in the testes?
++Sertoli cells
+-Myoid cells
+-Spermatozoa
+-Interstitial cells
+-Leydig cells
+
+#Which structure carries sperm from the epididymis to the ejaculatory duct?
++Vas deferens
+-Seminiferous tubule
+-Epididymal duct
+-short straight tubules
+-Rete testis
+
+#Which of the following cell types is responsible for the production of the androgen-binding protein (ABP)?
++Sertoli cells
+-Myoid cells
+-Spermatozoa
+-Interstitial cells
+-Leydig cells
+
+#Which of the following cell types is responsible for the production of the Mullerian inhibiting factor (MIF)?
++Sertoli cells
+-Myoid cells
+-Spermatozoa
+-Interstitial cells
+-Leydig cells
+
+#During spermatogenesis, spermatogonia undergo mitotic division to produce:
++Primary spermatocytes
+-Secondary spermatocytes
+-Spermatozoa
+-Spermatids
+-Spermatozoa and secondary spermatocytes
+
+#Spermatogonia are located in which region of the seminiferous tubules?
++basal compartment
+-adluminal compartment
+-Interstitial region
+-Rete testis
+-Epididymal region
+
+#Which hormone regulates the production of testosterone by Leydig cells?
++LH
+-FSH
+-ABH
+-ADH
+-ACTH
+
+#Identify the stem cells of spermatozoa that produce all spermatogenic lineage cells.
++spermatogonia A dark
+-spermatogonia A pale
+-Spermatogonia B
+-Spermatogonia C pale
+-Primary spermatocyte
+
+#Identify the enzyme that is present in the acrosome of spermatozoa.
++acrosin
+-amylase
+-collagenase
+-lipase
+-isomerases
+
+#What kind of epithelium lines short straight tubules?
++Sertoli cells
+-Leydig cells
+-low columnar epithelium
+-simple squamous epithelium
+-pseudostartified epithelium
+
+#What kind of epithelium lines rete testis?
++simple cuboidal epithelium
+-transitional epithelim
+-mesothelium
+-simple squamous epithelium
+-pseudostartified epithelium
+
+#Identify the function of nonciliated cells of efferent ductules.
++absorb the fluid
+-producing ABP
+-makes blood-testis-barrier
+-transport of testosteron
+-contract and moves sprematozoa
+
+#Which epithelial cell type lines the epididymal duct and is responsible for absorbing excess fluid and providing nutrients to sperm?
++Pseudostratified columnar epithelium
+-Transitional epithelium
+-Simple squamous epithelium
+-Simple cuboidal epithelium
+-Stratified squamous epithelium
+
+#What is the function of the stereocilia found on the epithelial cells of the epididymal duct?
++Absorption of excess fluid
+-Secretion of hormones
+-Protection against pathogens
+-Production of enzymes
+-makes blood-testis-barrier
+
+#Where does decapacitation mainly occur within the male reproductive tract?
++Epididymis
+-Vas deferens
+-Seminiferous tubules
+-Prostate gland
+-Rete testis
+
+#What role does decapacitation play in sperm physiology?
++It inhibits acrosome reaction
+-It enhances sperm motility
+-It promotes sperm binding to the zona pellucida
+-It facilitates sperm-egg fusion
+-It prepares sperm for fertilization
+
+#What type of epithelium lines the lumen of the vas deferens?
++Pseudostratified columnar epithelium
+-Transitional epithelium
+-Simple cuboidal epithelium
+-Stratified squamous epithelium
+-Simple squamous epithelium
+
+#Which of the following structures is continuous with the epididymis and connects to the ejaculatory duct?
++Vas deferens
+-Rete testis
+-Seminiferous tubules
+-straight tubules
+-efferent ductules
+
+#Identify the muscular layers of vas deference.
++longitudinal, circular, longitudinal
+-longitudinal, circular, oblique
+-circular, longitudinal, circular
+-oblique, circular, longitudinal
+-longitudinal, oblique, circular
+
+#Which of the following glands produces a fluid rich in fructose, fibrinogen, and prostaglandins that nourishes and activates sperm?
++Seminal vesicles
+-Prostate gland
+-Bulbourethral gland
+-Cowper's gland
+-Epididymis
+
+#What is the function of the bulbourethral gland (Cowper's gland) in the male reproductive system?
++Produces mucus for lubrication
+-Secretes enzymes for breaking down clots
+-Activates sperm
+-Provides nutrients for sperm
+-Neutralizes acidic vaginal environment
+
+#Which of the following glands is responsible for producing a pre-ejaculatory fluid that lubricates the urethra and neutralizes any acidic urine remnants?
++Bulbourethral gland
+-Epididymis
+-Seminal vesicles
+-Prostate gland
+-Penis
+
+#Which part of the penis contains the glans?
++corpus spongiosum
+-corpus cavernosum
+-membraneous part of penis
+-tunica albuginea
+-prostatic part of penis
+
+#Interstitial cells of Leydig have an important function in male gamete production. Because of this function, which of the following organelles is abundant within these cells?
++smooth endoplasmic reticulum
+-peroxisomes
+-polyribosomes
+-Golgi complexes
+-lysosomes
+
+#A man with a pituitary gonadotrophic tumor causing hyposecretion of FSH is most likely to exhibit which condition?
++Low sperm count
+-prostatic hyperthrophy
+-low serum testosterone level
+-loss of libido
+-no symptoms, since he has no ovarian follicles
+
+#Which of the following organs is normally characterized by the accumulation of corpora amylacea with increasing age?
++Prostate
+-Seminal vesicles
+-Bulbourethral gland
+-Cowper's gland
+-Epididymis
+
+#What is the function of the dartos muscle of the scrotum?
++Regulates temperature
+-Contracts to eject semen during ejaculation
+-Facilitates urine flow through the urethra
+-Contraction leads to erection of the penis
+-Provides structural support to the erectile tissue
+
+#Which layer of the uterus undergoes cyclic changes during the menstrual cycle?
++functional layer of endometrium
+-perimysium
+-myometrium
+-perimetrium
+-medulla
+
+#Which cells in the ovary are responsible for producing estrogen ?
++Granulosa cells
+-Theca cells
+-oocyte
+-zona pellucida
+-peg cells
+
+#What is the function of the corpus luteum?
++Secretion of progesterone
+-Egg maturation
+-Ovulation
+-Secretion of LH
+-prevent spermatozoa from decapacitation
+
+#Which hormone stimulates the proliferation of the endometrial lining during the menstrual cycle?
++Estrogen
+-Progesterone
+-LH
+-FSH
+-hCG
+
+#What type of epithelium lines the vagina?
++Stratified squamous nonkeratinized epithelium
+-Stratified squamous keratinized epithelium
+-Simple columnar epithelium
+-Transitional epithelium
+-Pseudostratified epithelium
+
+#Which structure serves as the site of fertilization?
++Fallopian tube
+-Vagina
+-Cervix
+-Uterus
+-Ovary
+
+#Which cells in the ovary produce and secrete androgens?
++Theca interna cells
+-Theca externa cells
+-Oogonia
+-Primordial follicles
+-Granulosa cells
+
+#What hormone triggers ovulation in the menstrual cycle?
++LH
+-FSH
+-Estrogen
+-Progesteron
+-hCG
+
+#Which hormone is responsible for maintaining the uterine lining during pregnancy?
++Progesterone
+-FSH
+-LH
+-Estrogen
+-hCG
+
+#Which hormone is responsible for the maintenance of the corpus luteum during early pregnancy?
++hCG
+-FSH
+-LH
+-Estrogen
+-Progesterone
+
+#Which hormone stimulates the development of the primordial follicle to become the Graafian follicle in the ovary?
++FSH
+-hCG
+-LH
+-Estrogen
+-Progesterone
+
+#What type of epithelium lines the fallopian tubes?
++Simple columnar epithelium
+-Transitional epithelium
+-Pseudostratified epithelium
+-Simple cuboidal epithelium
+-Simple squamous epithelium
+
+#Which part of the ovary contains the oocytes in various stages of development?
++Cortex
+-Medulla
+-Hilum
+-Germinal epithelium
+-tunica albuginea
+
+#Which type of ovarian follicle contains antrum?
++secondary follicle
+-primary follicle
+-primordial follicle
+-adluminal follicle
+-thyroid follicle
+
+#What kind of structures are present in ovarian medulla?
++LCT, blood vessels
+-primordial follicles
+-secondary follicles
+-primary follicles
+-Germinal epithelium
+
+#What kind of substance forms zona pellucida?
++glycoprotein
+-proteoglycan
+-GAGs
+-hyaluronic acid
+-proteins
+
+#What kind of structure consisting of granulosa cells forms a small hillock to support the oocyte?
++cumulus oopharus
+-corona radiata
+-zona pellucida
+-atresia
+-Theca
+
+#What kind of structure consisting of granulosa cells surrounds the oocyte and leaves with it during the ovulation?
++corona radiata
+-cumulus oopharus
+-zona pellucida
+-atresia
+-Theca
+
+#Which part of the ovarian follicle is directly in contact with the oocyte?
++Zona pellucida
+-Granulosa cells
+-Theca interna
+-Antrum
+-Theca externa
+
+#Endometrial glands are typically most fully developed and filled with product during which day(s) or phase of a woman’s cycle?
++days 15-28
+-proliferative phase
+-days 1-4
+-Menstrual phase
+-the day ovulation occurs
+
+#Which stage of ovarian follicle development is characterized by an initial period of follicular fluid accumulation?
++secondary follicle
+-primary follicle
+-primordial follicle
+-Mature follicle
+-Graafian follicle
+
+#Identify the female reproductive system's glands that are homologous to the male bulbourethral glands.
++greater vestibular glands (of Bartholin)
+-cervical glands
+-tubular uterine glands
+-peg cells of uterine tube
+-tubuloacinar vestibular glands
+
+#Identify the female resproductive system's organ that is homologous to the penis with paired corpora cavernosa.
++clitoris
+-labia majora
+-labia minora
+-vestibule
+-greater vestibular glands (of Bartholin)
+
+#Identify the female reproductive system's organ that is homologous and histologically similar to the skin of the scrotum
++labia majora
+-clitoris
+-labia minora
+-vestibule
+-greater vestibular glands (of Bartholin)
+
+#Why it is necessary to have low ph in vagina?
++protection against pathogenic microorganisms
+-to inhibit spermatozoa
+-to activate spermatozoa
+-to increase the level of estrogen and progesterone
+-to increase the blood flow to vagina
+
+#Identify the part of the uterus that does not shed during menstruation.
++endocervical mucosa
+-fundus
+-body
+-vagina
+-uterine tube
+
+#Identify the hormone that causes the uterine glands to secrete and accumulate glycogen, dilating the glandular lumens, and becoming coiled.
++Progesterone
+-Estrogen
+-FSH
+-LH
+-hCG
+
+#Identify the period during which the endometrium reaches its maximum thickness (5 mm), as a result of the accumulation of secretions and edema in the stroma.
++Secretory phase
+-Proliferative phase
+-Menstrual period
+-Follicular phase
+-Ovulation
+
+#Identify arteries that supply functional layer of endometrium.
++spiral arteries
+-straight arteries
+-arcuate arteries
+-inferior mesenteric artery
+-superior mesenteric artery
+
+#Which layer of the endometrium undergoes extensive glandular secretion during the secretory phase?
++functional layer of endometrium
+-basal layer of endometrium
+-myometrium
+-perimetrium
+-tunica albuginea
+
+#A 28-year-old woman presents with complaints of heavy menstrual bleeding. She reports regular menstrual cycles with a duration of 28 days. Pelvic examination reveals a normal-sized uterus with no palpable masses. An endometrial biopsy is performed, and histological examination reveals thickened endometrial glands and stroma with prominent tortuous glands. What phase of the menstrual cycle is likely represented by the histological findings in this case?
++Secretory phase
+-Menstrual phase
+-Proliferative phase
+-Ovulatory phase
+-Follicular phase
+
+#Ovulation is the process by which:
++A mature ovum is released from the ovary
+-Fertilization occurs in the fallopian tube
+-Implantation of the embryo takes place in the uterus
+-Menstruation begins
+-The uterine lining sheds during menstruation
+
+#During which phase of the menstrual cycle does ovulation typically occur?
++Ovulatory phase
+-Luteal phase
+-Proliferative phase
+-Menstrual phase
+-Follicular phase
+
+#Ovulation is triggered by a surge in the hormone:
++LH
+-FSH
+-ADH
+-TSH
+-hCG
+
+#Ovulation typically occurs approximately how many days before the onset of menstruation in a regular 28-day menstrual cycle?
++10-14 days
+-16-20 days
+-21-24 days
+-25-28 days
+-5-7 days
+
+#The release of the mature ovum during ovulation is facilitated by the rupture of the:
++Graafian follicle
+-Corpus luteum
+-Corpus albicans
+-Primary follicle
+-Secondary follicle
+
+#Identify the structure that is responsible for regeneration of functional layer of uterus.
++basal ends of uterine glands
+-myometrium
+-straight arteries
+-arcuate arteries
+-cervical mucosa
+
+#Which hormone is responsible for the regeneration of the functional layer of the uterus?
++estrogen
+-Progesterone
+-testosterone
+-aldosteron
+-LH
+
+#Identify a period that is characterized by the detaching of the functional layer from the endometrium and sloughing away, including the surface epithelium, most glands, the stroma, and blood-filled lacunae.
++Menstrual phase
+-secretory phase
+-proliferative phase
+-follicular phase
+-luteal phase
+
+#Identify arteries that are sensitive to progesterone.
++spiral arteries
+-arcuate arteries
+-straight arteries
+-inferior mesenteric artery
+-superior mesenteric artery
+
+#Identify the structure that is formed by separating the periosteal and the meningial layers of dura mater.
++dural venous sinuses
+-epidural space
+-subdural space
+-subarschnoid space
+-posterior horns
+
+#Which layer of the meninges adheres closely to the surface of the brain and spinal cord?
++Pia mater
+-Dura mater
+-Arachnoid mater
+-Subarachnoid space
+-dural venous sinuses
+
+#Where is the cerebrospinal fluid (CSF) found in relation to the meninges?
++Subarachnoid space
+-Dura mater
+-subdural space
+-epidural space
+-Pia mater
+
+#Which meningeal layer contains trabeculae composed of collagen and fibroblasts?
++Arachnoid mater
+-Dura mater
+-subdural space
+-epidural space
+-Pia mater
+
+#Which meningeal layer extends into the dural venous sinuses and forms arachnoid villi?
++Arachnoid mater
+-Dura mater
+-subdural space
+-epidural space
+-Pia mater
+
+#The subarachnoid space is filled with:
++Cerebrospinal fluid (CSF)
+-Connective tissue
+-Fat
+-Blood
+-Lymph
+
+#What is the function of arachnoid vili?
++remove CSF into dural venous sinus
+-produce CSF in brain
+-producing perilym in inner ear
+-removing perilymp into inner ear
+-exchange CSF and perilymph
+
+#Where is cerebrospinal fluid (CSF) produced?
++Choroid plexus
+-Subarachnoid space
+-dural venous sinuses
+-blood brain barier
+-right and left hemisphere
+
+#Identify the cells of the choroid plexus that produce CSF.
++ependymal cells
+-astrocytes
+-oligodendrocytes
+-microglial cells
+-Schwan cells
+
+#Identify the cells of blood-brain barrier.
++astrocytes
+-ependymal cells
+-oligodendrocytes
+-microglial cells
+-Schwan cells
+
+#Which of the following cells are responsible for myelinating axons in the peripheral nervous system?
++Schwan cells
+-ependymal cells
+-oligodendrocytes
+-microglial cells
+-astrocytes
+
+#Bundles of axons within the peripheral nervous system are called:
++Nerves
+-Nuclei
+-Ganglia
+-Nodes of Ranvier
+-Fascicle
+
+#What is the connective tissue layer that surrounds a bundle of nerve fibers within the peripheral nervous system?
++Perineurium
+-Fascicle
+-Endoneurium
+-Epineurium
+-Nuclei
+
+#Bundle of axons within the peripheral nervous system is called:
++Fascicle
+-Nuclei
+-Ganglia
+-Nodes of Ranvier
+-Granules
+
+#The outermost connective tissue layer surrounding an entire nerve is called:
++Epineurium
+-Fascicle
+-Neurolemma
+-Perineurium
+-Endoneurium
+
+#What is the term for the small gaps between Schwann cells along a myelinated axon?
++Node of Ranvier
+-Synapse
+-Ganglion
+-Perineurium
+-Endoneurium
+
+#The neuronal cell bodies of the PNS are located in structures called:
++Ganglion
+-Tracts
+-Nuclei
+-Nuclei
+-Cortex
+
+#Immediately around the external lamina of the Schwann cells is a thin layer called:
++Endoneurium
+-Perineurium
+-Epineurium
+-Fascicle
+-Ganglion
+
+#Identify layers of blood-brain barier.
++endothelim of capillaries, basement membrane, astrocytes
+-fenestrated endothelium of capillaries, basal lamina, slit diaphragm
+-endothelium of capillaies, basal lamina, pneumocytes type I
+-endothelium of capillaries, basement membrane, interstitial tissue, myoid cells, basement membrane, Sertoli cells
+-endothelium of capillaries, basement membrane, thymic epithelial cells
+
+#What is the primary function of the myelin sheath in the peripheral nervous system?
++To facilitate the conduction of nerve impulses
+-To protect nerve fibers from mechanical damage
+-none of them
+-To provide structural support to nerve fibers
+-To enhance the flow of cerebrospinal fluid around nerve fibers
+
+#Identify components of the fibrous layer of the eye.
++sclera and cornea
+-choroid and sclera
+-choroid, ciliary body and iris
+-retina
+-sclera and retina
+
+#Identify components of the vascular layer of the eye.
++choroid, ciliary body and iris
+-sclera and cornea
+-choroid and sclera
+-retina
+-sclera and retina
+
+#Identify components of the inner sensory layer of the eye.
++retina
+-sclera and cornea
+-choroid and sclera
+-choroid, ciliary body and iris
+-sclera and retina
+
+#Identify the organ that surrounds a central opening, a pupil of the eye.
++iris
+-cornea
+-ciliary body
+-sclera
+-lens
+
+#Identify the location of the anterior chamber.
++between the cornea and iris
+-between cornea and sclera
+-between iris and lens
+-between retina and vitreus body
+-between lens and retina
+
+#Identify the location of the posterior chamber.
++between iris and lens
+-between cornea and sclera
+-between the cornea and iris
+-between retina and vitreus body
+-between lens and retina
+
+#Identify the component of the eye that protects the more delicate internal structures and provides sites for muscle insertion.
++sclera
+-iris
+-ciliary body
+-choroid
+-retina
+
+#What kind of epithelium lines corneal epithelium?
++stratified squamous epithelium
+-simple squamous
+-stratified columnar epithelium
+-stratified cuboidal epithelium
+-transitional epithelium
+
+#What kind of structure is formed from the corneal epithelium in the limbus?
++conjunctia
+-trabecular meshwork
+-scleral venous sinus
+-joins sclera
+-iris
+
+#What kind of structure is formed from the Descemet membrane and its simple endothelium in the limbus?
++trabecular meshwork
+-conjunctia
+-ciliary body
+-joins sclera
+-iris
+
+#Identify the function of scleral venous sinus.
++removing of aqueous humor from anterior chamber
+-producing aqueous humor into anterior chamber
+-regulates pupil
+-changes the shape of lens
+-detects the light
+
+#Identify the structure that produces aqueous humor.
++ciliary processes
+-ciliary muscules
+-ciliary zonules
+-choroid
+-iris
+
+#Identify the function of ciliary processes.
++produce aqueous humor
+-affects the shape of the lens
+-prevents penetration of sunlight
+-regulates pupil
+-holds the lens in place
+
+#Identify the function of ciliary muscles.
++affects the shape of the lens
+-produce aqueous humor
+-prevents penetration of sunlight
+-regulates pupil
+-holds the lens in place
+
+#Identify the function of ciliary zonules.
++holds the lens in place
+-produce aqueous humor
+-prevents penetration of sunlight
+-regulates pupil
+-affects the shape of the lens
+
+#Identify the component of the eye that consists mainly dense layer of fibroblasts and melanocytes and determine the color eye.
++iris
+-ciliary muscules
+-ciliary processes
+-sclera
+-cornea
+
+#What is the function of the cornea in the eye?
++To regulate light entering the eye
+-To produce aqueous humor
+-To accommodate lens shape
+-To support the retina
+-To detect color
+
+#Which layer of the retina contains photoreceptor cells?
++Outer nuclear layer
+-Outer plexiform layer
+-Inner plexiform layer
+-Inner nuclear layer
+-Ganglion cell layer
+
+#Which structure is responsible for regulating the amount of light entering the eye?
++Iris
+-Sclera
+-Choroid
+-Optic nerve
+-Vitreous humor
+
+#Which structure provides nourishment to the avascular cornea?
++Ciliary body
+-Iris
+-Sclera
+-Conjunctiva
+-retina
+
+#Which part of the eye is responsible for accommodation by changing the shape of the lens?
++Ciliary body
+-Cornea
+-Sclera
+-Conjunctiva
+-retina
+
+#Which structure controls the size of the pupil to regulate the amount of light entering the eye?
++Iris
+-Ciliary body
+-Lens
+-Optic nerve
+-retina
+
+#Which layer of the eye contains the axons of the ganglion cells?
++nerve fiber layer
+-Ganglion cell layer
+-Inner nuclear layer
+-Outer nuclear layer
+-Inner plexiform layer
+
+#Which part of the eye contains the highest concentration of cones, responsible for color vision?
++Fovea centralis
+-Optic disc
+-blind spot
+-Lens
+-macula lutea
+
+#What is the function of the fovea centralis?
++To provide the sharpest vision
+-To produce tears
+-To regulate intraocular pressure
+-To provide attachment for extraocular muscles
+-changes the shape of lens
+
+#What is the function of the macula lutea?
++To filter harmful UV radiation
+-To provide the sharpest vision
+-To regulate intraocular pressure
+-To provide attachment for extraocular muscles
+-changes the shape of lens
+
+#What type of cells are responsible for transmitting visual signals from photoreceptors to ganglion cells in the retina?
++Bipolar cells
+-Ganglion cells
+-Amacrine cells
+-Rods
+-Muller cells
+
+#Which layer of the eye is composed of collagen fibers and provides structural support?
++Sclera
+-Cornea
+-Choroid
+-Lens capsule
+-Retina
+
+#What is the function of the choroid in the eye?
++To supply nutrients to the outer layers of the retina
+-To adjust the size of the pupil
+-To regulate intraocular pressure
+-To produce aqueous humor
+-To support the lens
+
+#What is the main component of the lens that contributes to its refractive properties?
++Crystallin proteins
+-Glycosaminoglycans
+-Collagen fibers
+-Lipids
+-Elastin fibers
+
+#Identify the process that happens with ciliary muscle while looking at the far mountains.
++ciliary muscles relax
+-ciliary muscles contract
+-ciliary muscles not move
+-ciliary muscles become rigid
+-ciliary muscles degenerate
+
+#Identify the process that happens with ciliary muscle while reading a book.
++ciliary muscles contract
+-ciliary muscles relax
+-ciliary muscles not move
+-ciliary muscles become rigid
+-ciliary muscles degenerate
+
+#Identify the process that happens with lens while looking at the far mountains.
++lens flattened
+-lens rounded
+-lens disappears
+-lens degenerate
+-lens become rigid
+
+#Identify the process that happens with a lens while reading a book.
++lens rounded
+-lens flattened
+-lens disappears
+-lens degenerate
+-lens become rigid
+
+#Identify function of Muller cells in retina.
++metabolical support of neurons of retina
+-detect the light
+-detect color
+-produce tear film
+-produce aqueous humor
+
+#Identify components of eyelids.
++skin, muscle, conjunctiva
+-skin, sclera, cornea
+-conjunctiva, retina, iris
+-ciliary muscles and ciliary processes
+-choroid and iris
+
+#Which pigment is primarily found in rod cells?
++Rhodopsin
+-iodopsin
+-neuromelanin
+-eumelanin
+-pheomelanin
+
+#Cone cells are primarily responsible for:
++Detecting color
+-Detecting motion
+-Peripheral vision
+-Depth perception
+-Night vision
+
+#Rod cells are primarily responsible for:
++detecting light
+-Detecting motion
+-Detecting color
+-produce tear film
+-produce aqueous humor
+
+#Which pigment is primarily found in cone cells?
++iodopsin
+-Rhodopsin
+-Detecting color
+-produce tear film
+-produce aqueous humor
+
+#Identify the sensory organ that locates in the cochlear duct.
++spiral organ of Corti
+-maculae
+-cristae ampullares
+-malleus
+-stapedius
+
+#Which part of the membranous labyrinth is present in the vestibule?
++saccule and utricle
+-semicircular ducts
+-cochlear duct
+-modiolus
+-chochlear ganglion
+
+#Which part of the membranous labyrinth is present in the semicircular canals?
++semicircular ducts
+-saccule and utricle
+-cochlear duct
+-modiolus
+-chochlear ganglion
+
+#Which part of the membranous labyrinth is present in the cochlea?
++cochlear duct
+-saccule and utricle
+-semicircular ducts
+-modiolus
+-chochlear ganglion
+
+#Identify location of cochlear ganglion.
++modiolus
+-saccule and utricle
+-semicircular ducts
+-cochlear duct
+-chochlear ganglion
+
+#What kind of liquid fills all regions of the bony labyrinth and has an ionic composition similar to that of cerebrospinal fluid?
++perilymph
+-endolymph
+-CSF
+-aqueous humour
+-T3 and T4
+
+#What kind of liquid suspends and supports the closed membranous labyrinth and Protecting it from the hard wall of the bony labyrinth?
++perilymph
+-endolymph
+-CSF
+-aqueous humour
+-T3 and T4
+
+#What kind of liquid fills membranous labyrinth and it is characterized by high-K+and low-Na+content, similar to that of intracellular fluid?
++endolymph
+-perilymph
+-CSF
+-aqueous humour
+-T3 and T4
+
+#Which sensory organ detects linear movements and static position of the head?
++maculae
+-crista ampullares
+-spiral organ of Corti
+-Modiolus
+-cochlear ganglion
+
+#Which sensory organ detects rotational movements of head?
++crista ampullares
+-maculae
+-spiral organ of Corti
+-Modiolus
+-cochlear ganglion
+
+#Which sensory organ detects sounds?
++spiral organ of Corti
+-maculae
+-crista ampullares
+-Modiolus
+-cochlear ganglion
+
+#What kind of cells act as mechanoelectrical transducers, converting mechanical energy into the electrical energy of nerve action potentials?
++hair cells
+-nail cells
+-Bold cells
+-stereocilia cells
+-Microviliated cells
+
+#What kind of structure contains barrel-shaped crystals of CaCo3 and protein called otoliths?
++otholitic membrane
+-cupola
+-tympanic membrane
+-basilar membrane
+-sarcolemma
+
+#Identify the sensory organ, the overstimulation of which produces vertigo.
++cristae ampullares
+-cochlear ducts
+-organ of Corti
+-modiolus
+-maculae
+
+#Identify the sensory organ, the overstimulation of which produces motion sickness.
++maculae
+-cochlear ducts
+-organ of Corti
+-modiolus
+-cristae ampullares
+
+#What is cupola?
++The proteoglycan layer of crista ampullares
+-The proteoglycan layer of maculae
+-The proteoglycan layer of organ of Corti
+-The proteoglycan layer of Vitreous body
+-The proteoglycan layer of retina
+
+#What kind of membrane separates scala media from scala vestibuli?
++Vestibular membrane
+-Medial membrane
+-Basilar membrane
+-Basement membrane
+-tympanic membrane
+
+#What kind of membrane separates scala media from scala tympani?
++Basilar membrane
+-Medial membrane
+-Vestibular membrane
+-Basement membrane
+-tympanic membrane
+
+#Where do scala tympani and scala vestibuli communicate with each other?
++helicotrema
+-modiolus
+-cristae ampullares
+-chochlear ganglion
+-tympanic membrane
+
+#What kind of structure produces endolymph?
++stria vascularis
+-maculae
+-choroid plexus
+-ciliary processes
+-tympanic membrane
+
+#Identify the superior border of the middle ear.
++brain
+-mastoid process of temporal bone
+-external ear
+-oval and round window
+-nasopahrynx
+
+#Identify the lateral border of the middle ear.
++external ear
+-mastoid process of temporal bone
+-brain
+-oval and round window
+-nasopahrynx
+
+#Identify the posterior border of the middle ear.
++mastoid process of temporal bone
+-external ear
+-brain
+-oval and round window
+-nasopahrynx
+
+#Identify the medial border of the middle ear.
++oval and round window
+-external ear
+-brain
+-mastoid process of temporal bone
+-nasopahrynx
+
+#Identify the anterior border of the middle ear.
++nasopahrynx
+-external ear
+-brain
+-mastoid process of temporal bone
+-oval and round window
+
+#What is the function of the stria vascularis in the cochlea?
++Produces endolymph
+-Supports the hair cells
+-Transmits sound vibrations
+-Protects against loud noises
+-Filters high-frequency sounds
+
+#Which structure separates the middle ear from the external ear?
++Tympanic membrane
+-Cochlea
+-Oval window
+-Eustachian tube
+-Malleus
+
+#Which ossicle of the middle ear is attached to the tympanic membrane?
++Malleus
+-Incus
+-Stapes
+-Oval window
+-Round window
+
+#What is the function of the auditory ossicles in the middle ear?
++Transmit sound vibrations
+-Protect the inner ear
+-Equalize air pressure
+-Produce earwax
+-produce endolymph and perilymph
+
+#Which ossicle of the middle ear is attached to the oval window?
++Stapes
+-Malleus
+-Incus
+-Tympanic membrane
+-Auditory tube
+
+#What is the function of the tensor tympani muscle in the middle ear?
++Protect the inner ear from loud sounds
+-produce endolymph and perilymph
+-Equalize air pressure
+-Transmit sound vibrations
+-Produce earwax
+
+#The central cavity of the bony labyrinth is called:
++vestibule
+-cochlea
+-saccule
+-semicircular canals
+-maculae
+
+#Which cells of organ of Corti take a part in formation inner tunnel?
++Pillar cells
+-phalangeal cells
+-inner hair cells
+-outer hair cells
+-stria vascularis
+
+#Which organ's hair cells have precisely arranged V-shaped bundles of rigid stereocilia?
++organ of Corti
+-crista ampullares
+-maculae
+-oval window
+-stria vascularis
+
+#Which organ's hair cells lose its single larger kinocilium during development?
++organ of Corti
+-crista ampullares
+-maculae
+-oval window
+-stria vascularis
+
+#Identify cells that support outer and inner hair cells of organ of Corti.
++phalangeal cells
+-simple squamous epithelium
+-stria vascularis
+-Clara cells
+-Umbrella cells
+
+#A 45-year-old man presents with hearing loss and vertigo. He reports a recent history of upper respiratory tract infection. On examination, there is tenderness over the mastoid process. Otoscopic examination reveals a bulging tympanic membrane. Tuning fork tests suggest conductive hearing loss. What is the likely diagnosis, and which structure is most likely affected histologically?
++Otitis media; Tympanic membrane
+-Otitis externa; External auditory canal
+-Labyrinthitis; Cochlea
+-Meniere's disease; Vestibular apparatus
+-Benign paroxysmal positional vertigo (BPPV); Semicircular canals
+
+#Which types of epithelium are found in the respiratory tract (nasal cavity, trachea, bronchi)?
++Pseudostratified columnar epithelium
++Simple columnar epithelium (with cilia)
+-Simple squamous epithelium
+-Transitional epithelium
+
+#Which epithelial types are specialized for absorption?
++Simple columnar epithelium
++Simple cuboidal epithelium
+-Stratified squamous epithelium
+-Transitional epithelium
+
+#Which epithelial types provide protection from abrasion?
++Stratified squamous keratinized epithelium
++Stratified squamous nonkeratinized epithelium
+-Simple cuboidal epithelium
+-Simple squamous epithelium
+
+#Which epithelium types are typically found in the kidney tubules?
++Simple cuboidal epithelium
++Simple squamous epithelium (in nephron loops)
+-Stratified cuboidal epithelium
+-Pseudostratified columnar epithelium
+
+#Which epithelial types have cilia?
++Pseudostratified columnar epithelium
++Simple columnar epithelium (in some locations)
+-Simple squamous epithelium
+-Stratified squamous epithelium
+
+#Which epithelial types are found lining ducts of glands?
++Simple cuboidal epithelium
++Stratified cuboidal epithelium
+-Simple squamous epithelium
+-Transitional epithelium
+
+#Which epithelia are involved in secretion?
++Simple cuboidal epithelium
++Simple columnar epithelium
+-Stratified squamous keratinized epithelium
+-Transitional epithelium
+
+#Which epithelial types are found in the urinary system (ureter, bladder)?
++Transitional epithelium
++Simple cuboidal epithelium (in collecting ducts)
+-Stratified squamous keratinized epithelium
+-Pseudostratified epithelium
+
+#Which epithelial types are usually found in the alveoli of lungs and capillaries?
++Simple squamous epithelium
++Endothelium
+-Pseudostratified columnar epithelium
+-Stratified cuboidal epithelium
+
+#Which types of epithelium are capable of stretching and returning to original shape?
++Transitional epithelium
++Urothelium
+-Simple columnar epithelium
+-Stratified squamous epithelium
+
+#Which of the following are types of connective tissue proper?
++Loose connective tissue
++Dense irregular connective tissue
+-Hyaline cartilage
+-Blood
+
+#Which connective tissues contain collagen fibers?
++Tendons
++Ligaments
+-Blood
+-Adipose tissue
+
+#Which of the following are classified as specialized connective tissues?
++Cartilage
++Bone
+-Loose areolar connective tissue
+-Dense regular connective tissue
+
+#Which connective tissues store fat?
++White adipose tissue
++Brown adipose tissue
+-Elastic cartilage
+-Dense irregular connective tissue
+
+#Which of the following are connective tissue cells?
++Fibroblasts
++Macrophages
+-Keratinocytes
+-Neurons
+
+#Which connective tissues have gel-like ground substance?
++Areolar connective tissue
++Hyaline cartilage
+-Compact bone
+-Dense regular connective tissue
+
+#Which connective tissues are avascular?
++Cartilage
++Corneal connective layer
+-Bone
+-Adipose tissue
+
+#What are the functions of connective tissue?
++Support
++Transport of nutrients
+-Conduction of nerve impulses
+-Contraction of muscle
+
+#Which tissues provide strength and flexibility?
++Dense regular connective tissue
++Dense irregular connective tissue
+-Reticular tissue
+-White adipose tissue
+
+#Which fibers help connective tissues return to original shape after stretching?
++Elastic fibers
++Reticular fibers
+-Collagen fibers
+-Myofibrils
+
+#Which of the following are components of nervous tissue?
++Neurons
++Neuroglia
+-Osteocytes
+-Chondrocytes
+
+#Which cells support and protect neurons?
++Astrocytes
++Oligodendrocytes
+-Erythrocytes
+-Fibroblasts
+
+#Which of the following are types of neuroglia in the central nervous system (CNS)?+Microglia
++Ependymal cells
+-Schwann cells
+-Satellite cells
+
+#Which of the following are functions of neurons?
++Conduction of impulses
++Integration of sensory and motor information
+-Secretion of hormones
+-Production of collagen
+
+#Which of the following structures are found in a neuron?
++Axon
++Dendrite
+-Sarcomere
+-Lacuna
+
+#Which cells form myelin in the central nervous system?
++Oligodendrocytes
++Neuroglia
+-Schwann cells
+-Chondroblasts
+
+#Which cells form myelin in the peripheral nervous system (PNS)?
++Schwann cells
++Neurilemmocytes
+-Microglia
+-Astrocytes
+
+#What are the roles of astrocytes?
++Maintain blood-brain barrier
++Provide metabolic support to neurons
+-Phagocytosis of pathogens
+-Produce cerebrospinal fluid
+
+#Which of the following are excitable cells?
++Neurons
++Muscle fibers
+-Epithelial cells
+-Adipocytes
+
+#Which of the following belongs to the peripheral nervous system (PNS)?
++Schwann cells
++Sensory ganglia
+-Ependymal cells
+-Oligodendrocytes
+
+#Which of the following cells are part of the immune system?+T lymphocytes
++B lymphocytes
+-Erythrocytes
+-Chondrocytes
+
+#Which organs are primary lymphoid organs?
++Bone marrow
++Thymus
+-Spleen
+-Lymph nodes
+
+#Which of the following are components of the innate immune system?+Neutrophils
++Macrophages
+-Plasma cells
+-Memory B cells
+
+#Which of the following are functions of antibodies?
++Neutralization of pathogens
++Opsonization
+-Production of red blood cells
+-Secretion of enzymes
+
+#Which of the following cells produce antibodies?
++Plasma cells
++B cells
+-T helper cells
+-Macrophages
+
+#Which are secondary lymphoid organs?
++Lymph nodes
++Spleen
+-Thymus
+-Red bone marrow
+
+#Which of the following are antigen-presenting cells (APCs)?
++Macrophages
++Dendritic cells
+-Neutrophils
+-Eosinophils
+
+#Which of the following are types of T cells?
++Helper T cells (CD4+)
++Cytotoxic T cells (CD8+)
+-Natural killer cells
+-Plasma cells
+
+#Which cells are involved in allergic reactions?
++Basophils
++Mast cells
+-Neutrophils
+-Monocytes
+
+#Which of the following are part of the adaptive immune response?
++T lymphocytes
++B lymphocytes
+-Natural killer cells
+-Complement proteins
+
+#Which of the following are endocrine glands?
++Pituitary gland
++Thyroid gland
+-Sweat gland
+-Sebaceous gland
+
+#Which hormones are secreted by the anterior pituitary (adenohypophysis)?
++Growth hormone (GH)
++Adrenocorticotropic hormone (ACTH)
+-Antidiuretic hormone (ADH)
+-Oxytocin
+
+#Which glands secrete steroid hormones?
++Adrenal cortex
++Ovaries
+-Pancreas
+-Parathyroid glands
+
+#Which hormones are produced by the pancreas?
++Insulin
++Glucagon
+-Thyroxine
+-Aldosterone
+
+#Which of the following are functions of thyroid hormones?
++Regulate metabolism
++Stimulate growth and development
+-Decrease heart rate
+-Inhibit oxygen consumption
+
+#Which of the following are secreted by the adrenal medulla?
++Epinephrine
++Norepinephrine
+-Cortisol
+-Aldosterone
+
+#Which of the following hormones regulate calcium homeostasis?
++Parathyroid hormone (PTH)
++Calcitonin
+-Insulin
+-Oxytocin
+
+#Which endocrine glands are located in the brain?
++Pineal gland
++Pituitary gland
+-Thyroid gland
+-Adrenal gland
+
+#Which of the following hormones are involved in the stress response?
++Cortisol
++Epinephrine
+-Insulin
+-Calcitonin
+
+#Which endocrine glands are paired (have left and right parts)?
++Adrenal glands
++Ovaries
+-Pituitary gland
+-Pineal gland
+
+#Which of the following structures are part of the upper respiratory tract?
++Nasal cavity
++Pharynx
+-Trachea
+-Bronchioles
+
+#Which of the following are part of the lower respiratory tract?
++Trachea
++Bronchi
+-Nasal cavity
+-Oral cavity
+
+#Which of the following are functions of the respiratory system?
++Gas exchange
++Regulation of blood pH
+-Production of insulin
+-Breakdown of food
+
+#Which cells are involved in the cleaning of respiratory passages?
++Goblet cells
++Ciliated epithelial cells
+-Red blood cells
+-Chondrocytes
+
+#Which of the following structures contain cartilage?
++Trachea
++Primary bronchi
+-Alveoli
+-Capillaries
+
+#Which of the following occur during inhalation?
++Diaphragm contracts
++Thoracic cavity volume increases
+-Internal intercostal muscle contract
+-Lung pressure increases above atmospheric pressure
+
+#Which of the following are part of the respiratory zone where gas exchange occurs?
++Alveoli
++Respiratory bronchioles
+-Terminal bronchioles
+-Trachea
+
+#Which of the following are types of respiratory epithelium?
++Pseudostratified ciliated columnar epithelium
++Simple squamous epithelium (in alveoli)
+-Transitional epithelium
+-Stratified squamous keratinized epithelium
+
+#Which of the following muscles assist in forced exhalation?
++Internal intercostal muscles
++Abdominal muscles
+-Diaphragm
+-External intercostal muscles
+
+#Which of the following structures are involved in voice production?
++Larynx
++Vocal cords
+-Esophagus
+-Pharyngeal tonsils
+
+#Which of the following are parts of the gastrointestinal (GI) tract?
++Esophagus
++Stomach
+-Liver
+-Pancreas
+
+#Which of the following are accessory digestive organs?
++Liver
++Pancreas
+-Jejunum
+-Ileum
+
+#Which structures are involved in mechanical digestion?
++Teeth
++Stomach (muscular churning)
+-Gallbladder
+-Rectum
+
+#Which enzymes are involved in carbohydrate digestion?
++Salivary amylase
++Pancreatic amylase
+-Pepsin
+-Lipase
+
+#Which of the following are functions of the liver?
++Bile production
++Detoxification of blood
+-Secretion of insulin
+-Storage of feces
+
+#Which of the following are absorbed in the small intestine?
++Amino acids
++Monosaccharides
+-Water (mostly in large intestine)
+-Bile
+
+#Which of the following are parts of the large intestine?
++Cecum
++Colon
+-Duodenum
+-Pylorus
+
+#Which structures prevent food from entering the respiratory tract during swallowing?
++Epiglottis
++Soft palate
+-Trachea
+-Vocal cords
+
+#Which of the following are hormones involved in digestion?
++Gastrin
++Secretin
+-Adrenaline
+-Insulin
+
+#Which of the following organs secrete digestive enzymes?
++Pancreas
++Stomach
+-Liver
+-Gallbladder
+
+#Which of the following are primary organs of the urinary system?
++Kidneys
++Ureters
+-Adrenal glands
+-Pancreas
+
+#Which of the following are functions of the kidneys?
++Filtration of blood
++Regulation of blood pressure
+-Production of bile
+-Storage of urine
+
+#Which structures transport urine from kidneys to bladder?
++Ureters
++Smooth muscle peristalsis
+-Urethra
+-Renal pelvis
+
+#Which of the following are parts of a nephron?
++Glomerulus
++Loop of Henle
+-Ureter
+-Urinary bladder
+
+#Which hormones regulate kidney function?
++Aldosterone
++Antidiuretic hormone (ADH)
+-Insulin
+-Estrogen
+
+#Which of the following are filtered out at the glomerulus?
++Glucose
++Urea
+-Red blood cells
+-Plasma proteins
+
+#Which of the following are components of the renal corpuscle?
++Glomerulus
++Bowman's capsule
+-Loop of Henle
+-Collecting duct
+
+#Which of the following are functions of the urinary bladder?
++Storage of urine
++Micturition (urine expulsion)
+-Filtration of blood
+-Secretion of hormones
+
+#Which of the following structures are paired in the urinary system?
++Kidneys
++Ureters
+-Urinary bladder
+-Urethra (in females)
+
+#Which of the following are excretory products eliminated by the urinary system?+Urea
++Creatinine
+-Bile pigments
+-Carbon dioxide
+
+#Which of the following are primary male reproductive organs?
++Testes
++Seminiferous tubules
+-Prostate gland
+-Epididymis
+
+#Which of the following structures are involved in sperm transport?
++Vas deferens
++Epididymis
+-Seminal vesicle (secretory, not transport)
+-Bulbourethral gland
+
+#Which of the following produce seminal fluid?
++Seminal vesicles
++Prostate gland
+-Urethra
+-Epididymis
+
+#Which of the following are functions of the tests?
++Sperm production
++Testosterone secretion
+-Urine storage
+-Nutrient absorption
+
+#Which of the following hormones regulate male reproductive function?
++Luteinizing hormone (LH)
++Follicle-stimulating hormone (FSH)
+-Oxytocin
+-Prolactin
+
+#Which cells are responsible for testosterone production?
++Leydig cells
++Interstitial cells
+-Sertoli cells
+-Macrophages
+
+#Which of the following are parts of the spermatic cord?
++Vas deferens
++Testicular artery
+-Seminal vesicle
+-Urethra
+
+#Which of the following are found in the scrotum?
++Testes
++Epididymis
+-Prostate
+-Bulbourethral gland
+
+#Which of the following contribute to thermoregulation of tests?
++Cremaster muscle
++Pampiniform plexus
+-Seminal vesicle
+-Ureter
+
+#Which of the following are parts of the penis?
++Corpus cavernosum
++Corpus spongiosum
+-Ureter
+-Bladder
+
+#Which of the following are primary female reproductive organs?
++Ovaries
++Oocytes
+-Uterus
+-Fallopian tubes
+
+#Which of the following structures are part of the female reproductive tract?
++Uterus
++Vagina
+-Urethra
+-Bladder
+
+#Which of the following are functions of the ovaries?
++Production of ova (eggs)
++Secretion of estrogen and progesterone
+-Fertilization
+-Urine production
+
+#Which hormones regulate the female reproductive cycle?
++Luteinizing hormone (LH)
++Follicle-stimulating hormone (FSH)
+-Antidiuretic hormone (ADH)
+-Thyroxine
+
+#Which of the following are phases of the menstrual cycle?
++Follicular phase
++Luteal phase
+-Ovulation only
+-Maturation phase
+
+#Which structures transport the oocyte from the ovary to the uterus?
++Fallopian tubes
++Fimbriae
+-Vagina
+-Urethra
+
+#Which of the following are parts of the uterus?
++Endometrium
++Myometrium
+-Ovary
+-Cervical glands
+
+#Which hormones are produced by the corpus luteum?
++Progesterone
++Estrogen
+-Oxytocin
+-Testosterone
+
+#Which of the following are external female genitalia (vulva components)?
++Labia majora
++Clitoris
+-Cervix
+-Ovary
+
+#Which of the following changes occur during pregnancy?
++Thickening of endometrium
++Increase in progesterone levels
+-Decrease in hCG
+-Shrinkage of uterus
+
+#Which of the following are components of the central nervous system (CNS)?
++Brain
++Spinal cord
+-Spinal nerves
+-Cranial nerves
+
+#Which of the following are types of glial (neuroglial) cells in the CNS?
++Astrocytes
++Oligodendrocytes
+-Schwann cells
+-Satellite cells
+
+#Which of the following are functions of the nervous system?
++Sensory input
++Motor output
+-Blood filtration
+-Hormone production
+
+#Which of the following are parts of a neuron?
++Dendrites
++Axon
+-Myofibrils
+-Cilia
+
+#Which of the following are neurotransmitters?
++Acetylcholine
++Dopamine
+-Insulin
+-Melatonin
+
+#Which structures protect the central nervous system?
++Meninges
++Cerebrospinal fluid (CSF)
+-Ligaments
+-Cartilage
+
+#Which of the following are divisions of the autonomic nervous system?
++Sympathetic
++Parasympathetic
+-Somatic
+-Cognitive
+
+#Which of the following are functions of the sympathetic nervous system?
++Increased heart rate
++Pupil dilation
+-Stimulate digestion
+-Promote urination
+
+#Which of the following are parts of the brainstem?
++Medulla oblongata
++Pons
+-Cerebellum
+-Corpus callosum
+
+#Which of the following cranial nerves are purely sensory?
++Olfactory nerve (I)
++Optic nerve (II)
+-Facial nerve (VII)
+-Vagus nerve (X
+
+#Which of the following are components of the cardiovascular system?
++Heart
++Blood vessels
+-Lungs
+-Lymph nodes
+
+#Which of the following are types of blood vessels?
++Arteries
++Veins
+-Alveoli
+-Nephrons
+
+#Which of the following carry oxygen-rich blood?
++Pulmonary veins
++Aorta
+-Pulmonary arteries
+-Superior vena cava
+
+#Which of the following are chambers of the human heart?
++Left atrium
++Right ventricle
+-Aortic valve
+-Coronary sinus
+
+#Which of the following valves prevent backflow of blood in the heart?
++Mitral (bicuspid) valve
++Tricuspid valve
+-Aortic arch
+-Chordae tendineae
+
+#Which of the following are functions of the cardiovascular system?
++Transport of oxygen and nutrients
++Regulation of body temperature
+-Production of hormones
+-Filtration of blood
+
+#Which of the following are parts of the systemic circulation?
++Aorta
++Inferior vena cava
+-Pulmonary artery
+-Pulmonary vein
+
+#Which of the following blood vessels have valves?
++Veins
++Lymphatic vessels (though not part of cardiovascular system, relevant)
+-Arteries
+-Capillaries
+
+#Which of the following are types of capillaries?
++Continuous capillaries
++Fenestrated capillaries
+-Elastic capillaries
+-Lacteals
+
+#Which of the following are pacemaker structures of the heart?
++Sinoatrial (SA) node
++Atrioventricular (AV) node
+-Bundle of His
+-Chordae tendineae
+
+#Which of the following are the main layers of the skin?
++Epidermis
++Dermis
+-Hypothalamus
+-Submucosa
+
+#Which of the following are functions of the skin?
++Protection against pathogens
++Regulation of body temperature
+-Production of bile
+-Filtering blood
+
+#Which of the following are found in the epidermis?
++Keratinocytes
++Melanocytes
+-Fibroblasts
+-Adipocytes
+
+#Which of the following are types of skin glands?
++Sebaceous glands
++Sweat (sudoriferous) glands
+-Thyroid glands
+-Lacrimal glands
+
+#Which of the following are components of the dermis?
++Collagen fibers
++Blood vessels
+-Stratum basale
+-Hair shaft
+
+#Which of the following are pigments affecting skin color?
++Melanin
++Carotene
+-Hemoglobin in urine
+-Cholesterol
+
+#Which of the following are functions of hair?
++Protection from UV rays
++Sensory perception
+-Digestion
+-Blood circulation
+
+#Which of the following are sensory receptors in the skin?
++Meissner's corpuscles
++Pacinian corpuscles
+-Baroreceptors
+-Photoreceptors
+
+#Which of the following are associated with thermoregulation by the skin?
++Sweat glands
++Blood vessel dilation
+-Sebum secretion
+-Melanin production
+
+#Which of the following are parts of the hair structure?
++Hair follicle
++Hair bulb
+-Dermal papillae
+-Stratum lucidum
+
+#Which of the following are functions of the liver?
++Detoxification of blood
++Bile production
+-Insulin secretion
+-Enzyme digestion of proteins
+
+#Which of the following are lobes of the liver?
++Right lobe
++Left lobe
+-Inferior lobe
+-Middle lobe
+
+#Which of the following are components of the portal triad in the liver?
++Hepatic artery
++Portal vein
+-Central vein
+-Bile canaliculus
+
+#Which of the following are produced by the pancreas?
++Insulin
++Digestive enzymes
+-Bile
+-Glucagon-like peptide from stomach
+
+#Which of the following are exocrine functions of the pancreas?
++Secretion of amylase
++Secretion of lipase
+-Secretion of insulin
+-Secretion of glucagon
+
+#Which of the following are endocrine cells of the pancreas?
++Alpha cells
++Beta cells
+-Acinar cells
+-Kupffer cells
+
+#Which of the following structures transport bile?
++Common hepatic duct
++Common bile duct
+-Pancreatic duct
+-Cystic vein
+
+#Which of the following are enzymes secreted by the pancreas?
++Trypsinogen
++Pancreatic lipase
+-Pepsin
+-Bile salts
+
+#Which of the following are related to the liver's role in metabolism?
++Glycogen storage
++Conversion of ammonia to urea
+-Insulin production
+-Production of digestive HCl
+
+#Which of the following are true about bile?
++It emulsifies fats
++It is stored in the gallbladder
+-It digests proteins
+-It is secreted by the pancreas
+
+#Which of the following are examples of exocrine glands?
++Salivary glands
++Sweat glands
+-Pituitary gland
+-Thyroid gland
+
+#Which of the following are characteristics of exocrine glands?
++Secrete substances into ducts
++Release substances onto epithelial surfaces
+-Secrete hormones directly into the bloodstream
+-Secrete only water
+
+#Which of the following are types of exocrine gland secretions?
++Serous secretion
++Mucous secretion
+-Testosterone secretion
+-Adrenaline secretion
+
+#Which of the following glands produce saliva?
++Parotid glands
++Submandibular glands
+-Thyroid glands
+-Liver
+
+#Which of the following glands are involved in the secretion of digestive enzymes?
++Pancreas
++Salivary glands
+-Pituitary gland
+-Thyroid gland
+
+#Which of the following are functions of sweat glands?
++Thermoregulation
++Excretion of waste products
+-Secretion of digestive enzymes
+-Production of melanin
+
+#Which of the following glands are classified as merocrine glands?
++Sweat glands
++Salivary glands
+-Mammary glands
+-Sebaceous glands
+
+#Which of the following glands secrete sebaceous fluid?
++Sebaceous glands
++Mammary glands
+-Salivary glands
+-Sweat glands
+
+#Which of the following glands secrete mucus?
++Goblet cells
++Mucous glands
+-Thyroid gland
+-Adrenal glands
+
+#Which of the following are characteristics of apocrine glands?
++Found in armpits and genital regions
++Secrete a thicker, milky substance
+-Involved in thermoregulation
+-Secrete directly into the bloodstream
